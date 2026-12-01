@@ -660,17 +660,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858177/occurrences/8952700"
   },
   {
-    "uid": "schedule-request-3858181-occurrence-8952704",
-    "title": "3858181 - Basketball (Girls V) @ Canfield High School",
-    "summary": "3858181 - Basketball (Girls V) @ Canfield High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-11-30 6:00 PM",
-    "end": "2026-11-30 8:00 PM",
-    "location": "Canfield High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858181/occurrences/8952704"
-  },
-  {
     "uid": "schedule-request-3858184-occurrence-8952707",
     "title": "3858184 - Basketball (Boys V) @ Springfield High School",
     "summary": "3858184 - Basketball (Boys V) @ Springfield High School",
@@ -3441,17 +3430,6 @@
     "end": "2026-12-01 9:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4087859/occurrences/9484077"
-  },
-  {
-    "uid": "schedule-request-4087860-occurrence-9484078",
-    "title": "4087860 - Musical Workshop #1 @ PSHS Auditorium",
-    "summary": "4087860 - Musical Workshop #1 @ PSHS Auditorium",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-11-30 6:00 PM",
-    "end": "2026-11-30 8:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4087860/occurrences/9484078"
   },
   {
     "uid": "schedule-request-4087862-occurrence-9484081",

@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-01T05:23:34.981Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858181-occurrence-8952704",
+        "title": "3858181 - Basketball (Girls V) @ Canfield High School",
+        "type": "Athletics - Away",
+        "start": "2026-11-30 6:00 PM",
+        "end": "2026-11-30 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4087860-occurrence-9484078",
+        "title": "4087860 - Musical Workshop #1 @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-11-30 6:00 PM",
+        "end": "2026-11-30 8:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-11-29T21:06:04.478Z",
     "added": [],
     "removed": [
@@ -11226,20 +11247,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-09 5:00 PM",
         "end": "2026-09-09 6:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-09T21:28:23.355Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858260-occurrence-8952814",
-        "title": "3858260 - Poland Players Rehearsal @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-09 2:30 PM",
-        "end": "2026-09-09 5:00 PM"
       }
     ],
     "edited": []
