@@ -3454,17 +3454,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4087858/occurrences/9484076"
   },
   {
-    "uid": "schedule-request-4087859-occurrence-9484077",
-    "title": "4087859 - Musical Workshop #2 @ PSHS Auditorium",
-    "summary": "4087859 - Musical Workshop #2 @ PSHS Auditorium",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-01 6:00 PM",
-    "end": "2026-12-01 9:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4087859/occurrences/9484077"
-  },
-  {
     "uid": "schedule-request-4087862-occurrence-9484081",
     "title": "4087862 - Poland Players Rehearsal @ PSHS Auditorium",
     "summary": "4087862 - Poland Players Rehearsal @ PSHS Auditorium",
@@ -4255,6 +4244,72 @@
     "end": "2027-01-22 8:00 PM",
     "location": "TBD",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4114637/occurrences/9558822"
+  },
+  {
+    "uid": "schedule-request-4117843-occurrence-9568009",
+    "title": "4117843 - Foreign Language Placement Test @ PSHS Cafeteria",
+    "summary": "4117843 - Foreign Language Placement Test @ PSHS Cafeteria",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-03-10 12:30 PM",
+    "end": "2027-03-10 1:30 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117843/occurrences/9568009"
+  },
+  {
+    "uid": "schedule-request-4117844-occurrence-9568010",
+    "title": "4117844 - Incoming 9th Grade Orientation @ PSHS Auditorium",
+    "summary": "4117844 - Incoming 9th Grade Orientation @ PSHS Auditorium",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-02-18 5:30 PM",
+    "end": "2027-02-18 6:30 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117844/occurrences/9568010"
+  },
+  {
+    "uid": "schedule-request-4117913-occurrence-9568240",
+    "title": "4117913 - Kent CCP Application Day @ PSHS Auditorium",
+    "summary": "4117913 - Kent CCP Application Day @ PSHS Auditorium",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-02-02 8:15 AM",
+    "end": "2027-02-02 10:00 AM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117913/occurrences/9568240"
+  },
+  {
+    "uid": "schedule-request-4117914-occurrence-9568241",
+    "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "summary": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-02-02 2:15 PM",
+    "end": "2027-02-02 3:15 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117914/occurrences/9568241"
+  },
+  {
+    "uid": "schedule-request-4117914-occurrence-9568242",
+    "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "summary": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-02-03 2:15 PM",
+    "end": "2027-02-03 3:15 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117914/occurrences/9568242"
+  },
+  {
+    "uid": "schedule-request-4117914-occurrence-9568243",
+    "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "summary": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+    "type": "Other",
+    "color": "#828282",
+    "start": "2027-02-04 2:15 PM",
+    "end": "2027-02-04 3:15 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4117914/occurrences/9568243"
   },
   {
     "uid": "schedule-request-3998392-occurrence-9245646",

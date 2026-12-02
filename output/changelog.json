@@ -1,5 +1,62 @@
 [
   {
+    "timestamp": "2026-12-02T22:23:37.376Z",
+    "added": [
+      {
+        "uid": "schedule-request-4117843-occurrence-9568009",
+        "title": "4117843 - Foreign Language Placement Test @ PSHS Cafeteria",
+        "type": "Other",
+        "start": "2027-03-10 12:30 PM",
+        "end": "2027-03-10 1:30 PM"
+      },
+      {
+        "uid": "schedule-request-4117844-occurrence-9568010",
+        "title": "4117844 - Incoming 9th Grade Orientation @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-02-18 5:30 PM",
+        "end": "2027-02-18 6:30 PM"
+      },
+      {
+        "uid": "schedule-request-4117913-occurrence-9568240",
+        "title": "4117913 - Kent CCP Application Day @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-02-02 8:15 AM",
+        "end": "2027-02-02 10:00 AM"
+      },
+      {
+        "uid": "schedule-request-4117914-occurrence-9568241",
+        "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+        "type": "Other",
+        "start": "2027-02-02 2:15 PM",
+        "end": "2027-02-02 3:15 PM"
+      },
+      {
+        "uid": "schedule-request-4117914-occurrence-9568242",
+        "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+        "type": "Other",
+        "start": "2027-02-03 2:15 PM",
+        "end": "2027-02-03 3:15 PM"
+      },
+      {
+        "uid": "schedule-request-4117914-occurrence-9568243",
+        "title": "4117914 - 8th Grade Placement Testing @ PSHS Cafeteria",
+        "type": "Other",
+        "start": "2027-02-04 2:15 PM",
+        "end": "2027-02-04 3:15 PM"
+      }
+    ],
+    "removed": [
+      {
+        "uid": "schedule-request-4087859-occurrence-9484077",
+        "title": "4087859 - Musical Workshop #2 @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-01 6:00 PM",
+        "end": "2026-12-01 9:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-02T00:56:36.131Z",
     "added": [
       {
@@ -11232,34 +11289,6 @@
       }
     ],
     "removed": [],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-10T02:42:28.547Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857796-occurrence-8952204",
-        "title": "3857796 - Football (Boys F) vs Canfield High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-09 7:30 PM",
-        "end": "2026-09-09 9:30 PM"
-      },
-      {
-        "uid": "schedule-request-3857867-occurrence-8952275",
-        "title": "3857867 - Football (Boys 8) vs CANFIELD VILLAGE MIDDLE SCHOOL",
-        "type": "Athletics - Home",
-        "start": "2026-09-09 6:00 PM",
-        "end": "2026-09-09 8:00 PM"
-      },
-      {
-        "uid": "schedule-request-3428269-occurrence-8094722",
-        "title": "3428269 - PLSD - Board of Education Meeting",
-        "type": "Board Meeting",
-        "start": "2026-09-09 6:00 PM",
-        "end": "2026-09-09 8:00 PM"
-      }
-    ],
     "edited": []
   }
 ]
