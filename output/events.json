@@ -302,8 +302,8 @@
     "summary": "3858051 - Basketball (Girls V) @ Cardinal Mooney High School",
     "type": "Athletics - Away",
     "color": "#de0720",
-    "start": "2027-01-07 6:00 PM",
-    "end": "2027-01-07 8:00 PM",
+    "start": "2027-01-07 6:15 PM",
+    "end": "2027-01-07 8:15 PM",
     "location": "Cardinal Mooney High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858051/occurrences/8952464"
   },
@@ -1406,6 +1406,28 @@
     "end": "2027-01-20 7:30 PM",
     "location": "Liberty High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4101157/occurrences/9517188"
+  },
+  {
+    "uid": "schedule-request-4116586-occurrence-9563836",
+    "title": "4116586 - Basketball (Girls F) @ Struthers High School",
+    "summary": "4116586 - Basketball (Girls F) @ Struthers High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-01-28 6:00 PM",
+    "end": "2027-01-28 7:00 PM",
+    "location": "Struthers High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4116586/occurrences/9563836"
+  },
+  {
+    "uid": "schedule-request-4116587-occurrence-9563837",
+    "title": "4116587 - Basketball (Girls JV) @ Cardinal Mooney High School",
+    "summary": "4116587 - Basketball (Girls JV) @ Cardinal Mooney High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-01-07 5:30 PM",
+    "end": "2027-01-07 7:30 PM",
+    "location": "Cardinal Mooney High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4116587/occurrences/9563837"
   },
   {
     "uid": "schedule-request-3857770-occurrence-8952178",
@@ -2638,6 +2660,17 @@
     "end": "2026-12-23 12:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4113410/occurrences/9554354"
+  },
+  {
+    "uid": "schedule-request-4116475-occurrence-9563552",
+    "title": "4116475 - Basketball (Girls F) vs Struthers High School",
+    "summary": "4116475 - Basketball (Girls F) vs Struthers High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2026-12-22 4:00 PM",
+    "end": "2026-12-22 5:00 PM",
+    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4116475/occurrences/9563552"
   },
   {
     "uid": "schedule-request-3428269-occurrence-8094728",
