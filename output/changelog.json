@@ -1,5 +1,48 @@
 [
   {
+    "timestamp": "2026-12-03T21:56:36.642Z",
+    "added": [
+      {
+        "uid": "schedule-request-4118455-occurrence-9569845",
+        "title": "4118455 - Baseball (Boys JV) @ Hubbard High School",
+        "type": "Athletics - Away",
+        "start": "2027-04-14 5:00 PM",
+        "end": "2027-04-14 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4118454-occurrence-9569844",
+        "title": "4118454 - Baseball (Boys JV) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2027-05-12 5:00 PM",
+        "end": "2027-05-12 7:00 PM"
+      }
+    ],
+    "removed": [
+      {
+        "uid": "schedule-request-3858233-occurrence-8952756",
+        "title": "3858233 - High School Band/Choir Concert @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-02 7:30 PM",
+        "end": "2026-12-02 8:30 PM"
+      }
+    ],
+    "edited": [
+      {
+        "uid": "schedule-request-3857844-occurrence-8952252",
+        "title": "3857844 - Basketball (Girls JV) vs Canfield High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-14 5:30 PM",
+        "end": "2026-12-14 7:30 PM",
+        "changes": {
+          "title": {
+            "from": "3857844 - Basketball (Girls JV) vs Lakeview High School",
+            "to": "3857844 - Basketball (Girls JV) vs Canfield High School"
+          }
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T22:23:37.376Z",
     "added": [
       {
@@ -11275,20 +11318,6 @@
         "end": "2026-09-10 4:00 PM"
       }
     ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-10T16:51:27.716Z",
-    "added": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM"
-      }
-    ],
-    "removed": [],
     "edited": []
   }
 ]

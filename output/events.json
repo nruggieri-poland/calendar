@@ -1430,6 +1430,17 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4116587/occurrences/9563837"
   },
   {
+    "uid": "schedule-request-4118455-occurrence-9569845",
+    "title": "4118455 - Baseball (Boys JV) @ Hubbard High School",
+    "summary": "4118455 - Baseball (Boys JV) @ Hubbard High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-04-14 5:00 PM",
+    "end": "2027-04-14 7:00 PM",
+    "location": "Hubbard High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4118455/occurrences/9569845"
+  },
+  {
     "uid": "schedule-request-3857770-occurrence-8952178",
     "title": "3857770 - Basketball (Girls JV) vs Cardinal Mooney High School",
     "summary": "3857770 - Basketball (Girls JV) vs Cardinal Mooney High School",
@@ -1805,8 +1816,8 @@
   },
   {
     "uid": "schedule-request-3857844-occurrence-8952252",
-    "title": "3857844 - Basketball (Girls JV) vs Lakeview High School",
-    "summary": "3857844 - Basketball (Girls JV) vs Lakeview High School",
+    "title": "3857844 - Basketball (Girls JV) vs Canfield High School",
+    "summary": "3857844 - Basketball (Girls JV) vs Canfield High School",
     "type": "Athletics - Home",
     "color": "#131cf0",
     "start": "2026-12-14 5:30 PM",
@@ -2673,6 +2684,17 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4116475/occurrences/9563552"
   },
   {
+    "uid": "schedule-request-4118454-occurrence-9569844",
+    "title": "4118454 - Baseball (Boys JV) vs Hubbard High School",
+    "summary": "4118454 - Baseball (Boys JV) vs Hubbard High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-05-12 5:00 PM",
+    "end": "2027-05-12 7:00 PM",
+    "location": "Hubbard High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4118454/occurrences/9569844"
+  },
+  {
     "uid": "schedule-request-3428269-occurrence-8094728",
     "title": "3428269 - PLSD - Board of Education Meeting",
     "summary": "3428269 - PLSD - Board of Education Meeting",
@@ -3078,17 +3100,6 @@
     "end": "2027-05-07 5:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858232/occurrences/8952755"
-  },
-  {
-    "uid": "schedule-request-3858233-occurrence-8952756",
-    "title": "3858233 - High School Band/Choir Concert @ PSHS Auditorium",
-    "summary": "3858233 - High School Band/Choir Concert @ PSHS Auditorium",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-02 7:30 PM",
-    "end": "2026-12-02 8:30 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858233/occurrences/8952756"
   },
   {
     "uid": "schedule-request-3858234-occurrence-8952757",
