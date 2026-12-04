@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-04T10:55:08.916Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857789-occurrence-8952197",
+        "title": "3857789 - Basketball (Girls JV) vs Champion High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-03 5:30 PM",
+        "end": "2026-12-03 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-3857902-occurrence-8952310",
+        "title": "3857902 - Basketball (Girls V) vs Champion High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-03 7:00 PM",
+        "end": "2026-12-03 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858244-occurrence-8952767",
+        "title": "3858244 - Junior High Holiday Concert @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-03 7:00 PM",
+        "end": "2026-12-03 8:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-03T21:56:36.642Z",
     "added": [
       {
@@ -11295,27 +11323,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-10 5:30 PM",
         "end": "2026-09-10 7:30 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-10T22:12:02.329Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858259-occurrence-8952809",
-        "title": "3858259 - Poland Players Rehearsal @ TBD",
-        "type": "Other",
-        "start": "2026-09-10 2:30 PM",
-        "end": "2026-09-10 5:00 PM"
-      },
-      {
-        "uid": "schedule-request-3997949-occurrence-9243223",
-        "title": "3997949 - flagline practice @ PSHS Fieldhouse Lobby",
-        "type": "Other",
-        "start": "2026-09-10 2:30 PM",
-        "end": "2026-09-10 4:00 PM"
       }
     ],
     "edited": []
