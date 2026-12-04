@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-04T19:33:06.523Z",
+    "added": [
+      {
+        "uid": "schedule-request-4119819-occurrence-9573454",
+        "title": "4119819 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-02-23 6:00 PM",
+        "end": "2027-02-23 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119820-occurrence-9573455",
+        "title": "4119820 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-02-25 2:30 PM",
+        "end": "2027-02-25 5:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119821-occurrence-9573456",
+        "title": "4119821 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-02-26 6:00 PM",
+        "end": "2027-02-26 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119822-occurrence-9573457",
+        "title": "4119822 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-03-01 6:00 PM",
+        "end": "2027-03-01 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119822-occurrence-9573458",
+        "title": "4119822 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-03-02 6:00 PM",
+        "end": "2027-03-02 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119822-occurrence-9573459",
+        "title": "4119822 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-03-03 6:00 PM",
+        "end": "2027-03-03 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119822-occurrence-9573460",
+        "title": "4119822 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-03-04 6:00 PM",
+        "end": "2027-03-04 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4119822-occurrence-9573461",
+        "title": "4119822 - Poland Players Rehearsal @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2027-03-05 6:00 PM",
+        "end": "2027-03-05 8:00 PM"
+      }
+    ],
+    "removed": [],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-04T10:55:08.916Z",
     "added": [],
     "removed": [
@@ -11302,27 +11365,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-10 7:00 PM",
         "end": "2026-09-10 9:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-11T00:46:54.813Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857908-occurrence-8952316",
-        "title": "3857908 - Soccer (Boys V) vs South Range High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-10 5:00 PM",
-        "end": "2026-09-10 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857956-occurrence-8952364",
-        "title": "3857956 - Volleyball (Girls JV) vs Struthers High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-10 5:30 PM",
-        "end": "2026-09-10 7:30 PM"
       }
     ],
     "edited": []
