@@ -110,17 +110,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857996/occurrences/8952404"
   },
   {
-    "uid": "schedule-request-3857998-occurrence-8952406",
-    "title": "3857998 - Basketball (Boys V) @ Austintown Fitch High School",
-    "summary": "3857998 - Basketball (Boys V) @ Austintown Fitch High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-04 7:00 PM",
-    "end": "2026-12-04 9:00 PM",
-    "location": "Austintown Fitch High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857998/occurrences/8952406"
-  },
-  {
     "uid": "schedule-request-3857999-occurrence-8952407",
     "title": "3857999 - Basketball (Girls V) @ Hubbard High School",
     "summary": "3857999 - Basketball (Girls V) @ Hubbard High School",
@@ -724,17 +713,6 @@
     "end": "2027-02-02 9:00 PM",
     "location": "Struthers High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858196/occurrences/8952719"
-  },
-  {
-    "uid": "schedule-request-3858209-occurrence-8952732",
-    "title": "3858209 - Basketball (Boys JV) @ Austintown Fitch High School",
-    "summary": "3858209 - Basketball (Boys JV) @ Austintown Fitch High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-04 5:30 PM",
-    "end": "2026-12-04 7:30 PM",
-    "location": "Austintown Fitch High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858209/occurrences/8952732"
   },
   {
     "uid": "schedule-request-3858212-occurrence-8952735",

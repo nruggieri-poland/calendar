@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-05T02:11:44.002Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857998-occurrence-8952406",
+        "title": "3857998 - Basketball (Boys V) @ Austintown Fitch High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-04 7:00 PM",
+        "end": "2026-12-04 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858209-occurrence-8952732",
+        "title": "3858209 - Basketball (Boys JV) @ Austintown Fitch High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-04 5:30 PM",
+        "end": "2026-12-04 7:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-04T19:33:06.523Z",
     "added": [
       {
@@ -11346,27 +11367,6 @@
       }
     ],
     "removed": [],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-11T05:33:12.153Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857832-occurrence-8952240",
-        "title": "3857832 - Soccer (Girls V) vs South Range High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-10 7:00 PM",
-        "end": "2026-09-10 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857927-occurrence-8952335",
-        "title": "3857927 - Volleyball (Girls V) vs Struthers High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-10 7:00 PM",
-        "end": "2026-09-10 9:00 PM"
-      }
-    ],
     "edited": []
   }
 ]
