@@ -198,17 +198,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858019/occurrences/8952427"
   },
   {
-    "uid": "schedule-request-3858028-occurrence-8952441",
-    "title": "3858028 - Basketball (Girls JV) @ Boardman High School",
-    "summary": "3858028 - Basketball (Girls JV) @ Boardman High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-05 12:00 PM",
-    "end": "2026-12-05 2:00 PM",
-    "location": "Boardman High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858028/occurrences/8952441"
-  },
-  {
     "uid": "schedule-request-3858030-occurrence-8952443",
     "title": "3858030 - Basketball (Girls 7) @ STRUTHERS MIDDLE SCHOOL",
     "summary": "3858030 - Basketball (Girls 7) @ STRUTHERS MIDDLE SCHOOL",
@@ -1208,17 +1197,6 @@
     "end": "2027-01-09 11:00 AM",
     "location": "Austintown Fitch High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4081135/occurrences/9466208"
-  },
-  {
-    "uid": "schedule-request-4081138-occurrence-9466211",
-    "title": "4081138 - Wrestling (Boys MS) @ Mineral Ridge High School",
-    "summary": "4081138 - Wrestling (Boys MS) @ Mineral Ridge High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-05 10:00 AM",
-    "end": "2026-12-05 12:00 PM",
-    "location": "Mineral Ridge High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4081138/occurrences/9466211"
   },
   {
     "uid": "schedule-request-4081139-occurrence-9466212",
@@ -2572,17 +2550,6 @@
     "end": "2027-04-30 7:30 PM",
     "location": "Poland Seminary High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4063336/occurrences/9412835"
-  },
-  {
-    "uid": "schedule-request-4076191-occurrence-9453053",
-    "title": "4076191 - Wrestling (Boys V) vs TBD",
-    "summary": "4076191 - Wrestling (Boys V) vs TBD",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-05 10:00 AM",
-    "end": "2026-12-05 12:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4076191/occurrences/9453053"
   },
   {
     "uid": "schedule-request-4076307-occurrence-9453302",
