@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-06T01:24:48.694Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858048-occurrence-8952461",
+        "title": "3858048 - Basketball (Girls V) @ Boardman High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-05 1:30 PM",
+        "end": "2026-12-05 3:30 PM"
+      },
+      {
+        "uid": "schedule-request-4087858-occurrence-9484076",
+        "title": "4087858 - Spring Musical Tryouts @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-05 12:00 PM",
+        "end": "2026-12-05 3:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-05T19:46:21.531Z",
     "added": [],
     "removed": [
@@ -11351,20 +11372,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-12 10:00 AM",
         "end": "2026-09-12 12:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-12T02:44:56.236Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858221-occurrence-8952744",
-        "title": "3858221 - Football (Boys V) @ Canfield High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-11 7:00 PM",
-        "end": "2026-09-11 9:00 PM"
       }
     ],
     "edited": []

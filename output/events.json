@@ -264,17 +264,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858045/occurrences/8952458"
   },
   {
-    "uid": "schedule-request-3858048-occurrence-8952461",
-    "title": "3858048 - Basketball (Girls V) @ Boardman High School",
-    "summary": "3858048 - Basketball (Girls V) @ Boardman High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-05 1:30 PM",
-    "end": "2026-12-05 3:30 PM",
-    "location": "Boardman High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858048/occurrences/8952461"
-  },
-  {
     "uid": "schedule-request-3858051-occurrence-8952464",
     "title": "3858051 - Basketball (Girls V) @ Cardinal Mooney High School",
     "summary": "3858051 - Basketball (Girls V) @ Cardinal Mooney High School",
@@ -3364,17 +3353,6 @@
     "end": "2027-01-12 8:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4073153/occurrences/9446550"
-  },
-  {
-    "uid": "schedule-request-4087858-occurrence-9484076",
-    "title": "4087858 - Spring Musical Tryouts @ PSHS Auditorium",
-    "summary": "4087858 - Spring Musical Tryouts @ PSHS Auditorium",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-05 12:00 PM",
-    "end": "2026-12-05 3:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4087858/occurrences/9484076"
   },
   {
     "uid": "schedule-request-4087862-occurrence-9484081",
