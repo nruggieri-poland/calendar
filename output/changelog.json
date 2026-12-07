@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-07T23:30:23.249Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857836-occurrence-8952244",
+        "title": "3857836 - Basketball (Boys 7) vs South Range Middle School",
+        "type": "Athletics - Home",
+        "start": "2026-12-07 5:00 PM",
+        "end": "2026-12-07 6:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-06T18:27:15.414Z",
     "added": [],
     "removed": [
@@ -11344,20 +11358,6 @@
         "type": "Other",
         "start": "2026-09-12 9:30 AM",
         "end": "2026-09-12 5:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-12T20:02:54.328Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3874129-occurrence-8997988",
-        "title": "3874129 - PLB Cheer Practice @ Dave Pavlansky Field",
-        "type": "Other",
-        "start": "2026-09-12 2:00 PM",
-        "end": "2026-09-12 3:00 PM"
       }
     ],
     "edited": []
