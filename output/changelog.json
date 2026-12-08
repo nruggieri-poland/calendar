@@ -1,5 +1,27 @@
 [
   {
+    "timestamp": "2026-12-08T21:40:51.275Z",
+    "added": [
+      {
+        "uid": "schedule-request-4122337-occurrence-9580757",
+        "title": "4122337 - Basketball (Boys 8) vs TBD",
+        "type": "Athletics - Home",
+        "start": "2026-12-10 4:00 PM",
+        "end": "2026-12-10 5:00 PM"
+      }
+    ],
+    "removed": [
+      {
+        "uid": "schedule-request-4064429-occurrence-9415738",
+        "title": "4064429 - Math 24 Club Meeting",
+        "type": "School Activity",
+        "start": "2026-12-08 2:15 PM",
+        "end": "2026-12-08 3:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-08T09:29:54.200Z",
     "added": [],
     "removed": [
@@ -11375,26 +11397,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-13T20:09:39.652Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858033-occurrence-8952446",
-        "title": "3858033 - Golf (Boys V) @ Canterbury Golf Club Inc",
-        "type": "Athletics - Away",
-        "start": "2026-09-13 1:00 PM",
-        "end": "2026-09-13 3:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858256-occurrence-8952783",
-        "title": "3858256 - Poland Flag Football League @ Baird Mitchell",
-        "type": "Other",
-        "start": "2026-09-13 9:00 AM",
-        "end": "2026-09-13 2:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
