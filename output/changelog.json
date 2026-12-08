@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-12-08T09:29:54.200Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857988-occurrence-8952396",
+        "title": "3857988 - Basketball (Boys F) @ Struthers High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-07 5:00 PM",
+        "end": "2026-12-07 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857989-occurrence-8952397",
+        "title": "3857989 - Basketball (Girls 7) @ South Range Middle School",
+        "type": "Athletics - Away",
+        "start": "2026-12-07 5:00 PM",
+        "end": "2026-12-07 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858062-occurrence-8952475",
+        "title": "3858062 - Basketball (Girls 8) @ South Range Middle School",
+        "type": "Athletics - Away",
+        "start": "2026-12-07 6:00 PM",
+        "end": "2026-12-07 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857775-occurrence-8952183",
+        "title": "3857775 - Basketball (Girls V) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-07 7:00 PM",
+        "end": "2026-12-07 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857860-occurrence-8952268",
+        "title": "3857860 - Basketball (Girls JV) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-07 5:30 PM",
+        "end": "2026-12-07 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-3857952-occurrence-8952360",
+        "title": "3857952 - Basketball (Boys 8) vs South Range Middle School",
+        "type": "Athletics - Home",
+        "start": "2026-12-07 6:00 PM",
+        "end": "2026-12-07 7:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-07T23:30:23.249Z",
     "added": [],
     "removed": [
@@ -11344,20 +11393,6 @@
         "type": "Other",
         "start": "2026-09-13 9:00 AM",
         "end": "2026-09-13 2:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-12T22:46:24.294Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858258-occurrence-8952799",
-        "title": "3858258 - Poland Players Set Building @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-12 9:30 AM",
-        "end": "2026-09-12 5:00 PM"
       }
     ],
     "edited": []

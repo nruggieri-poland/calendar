@@ -44,28 +44,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857981/occurrences/8952389"
   },
   {
-    "uid": "schedule-request-3857988-occurrence-8952396",
-    "title": "3857988 - Basketball (Boys F) @ Struthers High School",
-    "summary": "3857988 - Basketball (Boys F) @ Struthers High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-07 5:00 PM",
-    "end": "2026-12-07 7:00 PM",
-    "location": "Struthers High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857988/occurrences/8952396"
-  },
-  {
-    "uid": "schedule-request-3857989-occurrence-8952397",
-    "title": "3857989 - Basketball (Girls 7) @ South Range Middle School",
-    "summary": "3857989 - Basketball (Girls 7) @ South Range Middle School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-07 5:00 PM",
-    "end": "2026-12-07 7:00 PM",
-    "location": "South Range Middle School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857989/occurrences/8952397"
-  },
-  {
     "uid": "schedule-request-3857990-occurrence-8952398",
     "title": "3857990 - Basketball (Girls 7) @ Girard Sr High School",
     "summary": "3857990 - Basketball (Girls 7) @ Girard Sr High School",
@@ -317,17 +295,6 @@
     "end": "2027-02-16 7:30 PM",
     "location": "Canfield High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858061/occurrences/8952474"
-  },
-  {
-    "uid": "schedule-request-3858062-occurrence-8952475",
-    "title": "3858062 - Basketball (Girls 8) @ South Range Middle School",
-    "summary": "3858062 - Basketball (Girls 8) @ South Range Middle School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-07 6:00 PM",
-    "end": "2026-12-07 7:00 PM",
-    "location": "South Range Middle School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858062/occurrences/8952475"
   },
   {
     "uid": "schedule-request-3858063-occurrence-8952476",
@@ -1386,17 +1353,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857770/occurrences/8952178"
   },
   {
-    "uid": "schedule-request-3857775-occurrence-8952183",
-    "title": "3857775 - Basketball (Girls V) vs Hubbard High School",
-    "summary": "3857775 - Basketball (Girls V) vs Hubbard High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-07 7:00 PM",
-    "end": "2026-12-07 9:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857775/occurrences/8952183"
-  },
-  {
     "uid": "schedule-request-3857780-occurrence-8952188",
     "title": "3857780 - Basketball (Girls V) vs Lakeview High School",
     "summary": "3857780 - Basketball (Girls V) vs Lakeview High School",
@@ -1804,17 +1760,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857856/occurrences/8952264"
   },
   {
-    "uid": "schedule-request-3857860-occurrence-8952268",
-    "title": "3857860 - Basketball (Girls JV) vs Hubbard High School",
-    "summary": "3857860 - Basketball (Girls JV) vs Hubbard High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-07 5:30 PM",
-    "end": "2026-12-07 7:30 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857860/occurrences/8952268"
-  },
-  {
     "uid": "schedule-request-3857862-occurrence-8952270",
     "title": "3857862 - Basketball (Boys V) vs Neshannock High School",
     "summary": "3857862 - Basketball (Boys V) vs Neshannock High School",
@@ -2187,17 +2132,6 @@
     "end": "2026-12-09 7:00 PM",
     "location": "47 College St. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857946/occurrences/8952354"
-  },
-  {
-    "uid": "schedule-request-3857952-occurrence-8952360",
-    "title": "3857952 - Basketball (Boys 8) vs South Range Middle School",
-    "summary": "3857952 - Basketball (Boys 8) vs South Range Middle School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-07 6:00 PM",
-    "end": "2026-12-07 7:00 PM",
-    "location": "47 College St. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857952/occurrences/8952360"
   },
   {
     "uid": "schedule-request-3857953-occurrence-8952361",
