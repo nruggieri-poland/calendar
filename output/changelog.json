@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-09T06:20:10.253Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857979-occurrence-8952387",
+        "title": "3857979 - Basketball (Boys V) @ Boardman High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-08 7:00 PM",
+        "end": "2026-12-08 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858172-occurrence-8952695",
+        "title": "3858172 - Basketball (Boys JV) @ Boardman High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-08 5:30 PM",
+        "end": "2026-12-08 7:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-08T21:40:51.275Z",
     "added": [
       {
@@ -11341,58 +11362,6 @@
           "location": {
             "from": "akron university,pshs stadium parking lot",
             "to": "pshs stadium parking lot,akron university"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-14T17:27:54.907Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858043-occurrence-8952456",
-        "title": "3858043 - Golf (Boys V) @ Canterbury Golf Club Inc",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 9:00 AM",
-        "end": "2026-09-14 11:00 AM"
-      },
-      {
-        "uid": "schedule-request-3971086-occurrence-9179504",
-        "title": "3971086 - YSU College visit @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-14 9:00 AM",
-        "end": "2026-09-14 10:00 AM"
-      }
-    ],
-    "edited": [
-      {
-        "uid": "schedule-request-3946919-occurrence-9153803",
-        "title": "3946919 - Soccer (Boys JV) @ Liberty High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 6:00 PM",
-        "end": "2026-09-15 8:00 PM",
-        "changes": {
-          "start": {
-            "from": "2026-09-15 7:00 PM",
-            "to": "2026-09-15 6:00 PM"
-          },
-          "end": {
-            "from": "2026-09-15 9:00 PM",
-            "to": "2026-09-15 8:00 PM"
-          }
-        }
-      },
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "pshs stadium parking lot,akron university",
-            "to": "akron university,pshs stadium parking lot"
           }
         }
       }
