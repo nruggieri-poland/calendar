@@ -1,5 +1,37 @@
 [
   {
+    "timestamp": "2026-12-09T21:57:38.612Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3998392-occurrence-9245646",
+        "title": "3998392 - PTO Meeting",
+        "type": "PTO Meeting",
+        "start": "2026-12-09 9:30 AM",
+        "end": "2026-12-09 11:30 AM"
+      }
+    ],
+    "edited": [
+      {
+        "uid": "schedule-request-4042494-occurrence-9353497",
+        "title": "4042494 - 2nd grade concert practice @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-14 11:00 AM",
+        "end": "2026-12-14 12:00 PM",
+        "changes": {
+          "start": {
+            "from": "2026-12-15 11:00 AM",
+            "to": "2026-12-14 11:00 AM"
+          },
+          "end": {
+            "from": "2026-12-15 12:00 PM",
+            "to": "2026-12-14 12:00 PM"
+          }
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T06:20:10.253Z",
     "added": [],
     "removed": [
@@ -11320,48 +11352,6 @@
           "location": {
             "from": "pshs stadium parking lot,akron university",
             "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-14T21:19:16.922Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858029-occurrence-8952442",
-        "title": "3858029 - Golf (Girls V) @ Lake Club",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 11:30 AM",
-        "end": "2026-09-14 1:30 PM"
-      },
-      {
-        "uid": "schedule-request-4003946-occurrence-9259856",
-        "title": "4003946 - Sweethearts Dance @ PE Gym",
-        "type": "Other",
-        "start": "2027-02-20 6:00 PM",
-        "end": "2027-02-20 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-4003947-occurrence-9259857",
-        "title": "4003947 - Set up for Sweethearts Dance @ PE Gym",
-        "type": "Other",
-        "start": "2027-02-20 10:00 AM",
-        "end": "2027-02-20 5:00 PM"
-      }
-    ],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "akron university,pshs stadium parking lot",
-            "to": "pshs stadium parking lot,akron university"
           }
         }
       }
