@@ -1,5 +1,61 @@
 [
   {
+    "timestamp": "2026-12-10T10:11:28.221Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858125-occurrence-8952648",
+        "title": "3858125 - Basketball (Boys 8) @ STRUTHERS MIDDLE SCHOOL",
+        "type": "Athletics - Away",
+        "start": "2026-12-09 6:00 PM",
+        "end": "2026-12-09 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858212-occurrence-8952735",
+        "title": "3858212 - Basketball (Boys 7) @ STRUTHERS MIDDLE SCHOOL",
+        "type": "Athletics - Away",
+        "start": "2026-12-09 5:00 PM",
+        "end": "2026-12-09 6:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857923-occurrence-8952331",
+        "title": "3857923 - Basketball (Girls 7) vs STRUTHERS MIDDLE SCHOOL",
+        "type": "Athletics - Home",
+        "start": "2026-12-09 5:00 PM",
+        "end": "2026-12-09 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857946-occurrence-8952354",
+        "title": "3857946 - Basketball (Girls 8) vs STRUTHERS MIDDLE SCHOOL",
+        "type": "Athletics - Home",
+        "start": "2026-12-09 6:00 PM",
+        "end": "2026-12-09 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3428269-occurrence-8094728",
+        "title": "3428269 - PLSD - Board of Education Meeting",
+        "type": "Board Meeting",
+        "start": "2026-12-09 6:00 PM",
+        "end": "2026-12-09 8:00 PM"
+      },
+      {
+        "uid": "schedule-request-4056719-occurrence-9389256",
+        "title": "4056719 - Football Banquet @ The Embassy",
+        "type": "Other",
+        "start": "2026-12-09 6:00 PM",
+        "end": "2026-12-09 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4113586-occurrence-9554770",
+        "title": "4113586 - Speech and Debate All Team Meeting @ PSHS Cafeteria\\, PSHS Library",
+        "type": "Other",
+        "start": "2026-12-09 4:00 PM",
+        "end": "2026-12-09 6:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-09T21:57:38.612Z",
     "added": [],
     "removed": [
@@ -11286,75 +11342,5 @@
       }
     ],
     "edited": []
-  },
-  {
-    "timestamp": "2026-09-15T00:10:09.342Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857982-occurrence-8952390",
-        "title": "3857982 - Volleyball (Girls JV) @ United High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 5:30 PM",
-        "end": "2026-09-14 7:30 PM"
-      },
-      {
-        "uid": "schedule-request-3858036-occurrence-8952449",
-        "title": "3858036 - Volleyball (Girls 8) @ Niles Middle School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 6:00 PM",
-        "end": "2026-09-14 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858149-occurrence-8952672",
-        "title": "3858149 - Tennis (Girls V) @ Struthers High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 4:00 PM",
-        "end": "2026-09-14 6:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858203-occurrence-8952726",
-        "title": "3858203 - Volleyball (Girls 7) @ Niles Middle School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 5:00 PM",
-        "end": "2026-09-14 6:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858223-occurrence-8952746",
-        "title": "3858223 - Soccer (Girls V) @ Girard Sr High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 5:00 PM",
-        "end": "2026-09-14 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858247-occurrence-8952770",
-        "title": "3858247 - Youngstown Football Official Association @ PSHS Cafeteria",
-        "type": "Other",
-        "start": "2026-09-14 6:00 PM",
-        "end": "2026-09-14 7:30 PM"
-      },
-      {
-        "uid": "schedule-request-3858262-occurrence-8952825",
-        "title": "3858262 - Poland Players Rehearsal @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-14 6:00 PM",
-        "end": "2026-09-14 8:00 PM"
-      }
-    ],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "pshs stadium parking lot,akron university",
-            "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
   }
 ]

@@ -374,17 +374,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858124/occurrences/8952647"
   },
   {
-    "uid": "schedule-request-3858125-occurrence-8952648",
-    "title": "3858125 - Basketball (Boys 8) @ STRUTHERS MIDDLE SCHOOL",
-    "summary": "3858125 - Basketball (Boys 8) @ STRUTHERS MIDDLE SCHOOL",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-09 6:00 PM",
-    "end": "2026-12-09 7:00 PM",
-    "location": "STRUTHERS MIDDLE SCHOOL",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858125/occurrences/8952648"
-  },
-  {
     "uid": "schedule-request-3858131-occurrence-8952654",
     "title": "3858131 - Basketball (Boys V) @ Hubbard High School",
     "summary": "3858131 - Basketball (Boys V) @ Hubbard High School",
@@ -636,17 +625,6 @@
     "end": "2027-02-02 9:00 PM",
     "location": "Struthers High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858196/occurrences/8952719"
-  },
-  {
-    "uid": "schedule-request-3858212-occurrence-8952735",
-    "title": "3858212 - Basketball (Boys 7) @ STRUTHERS MIDDLE SCHOOL",
-    "summary": "3858212 - Basketball (Boys 7) @ STRUTHERS MIDDLE SCHOOL",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-09 5:00 PM",
-    "end": "2026-12-09 6:00 PM",
-    "location": "STRUTHERS MIDDLE SCHOOL",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858212/occurrences/8952735"
   },
   {
     "uid": "schedule-request-3858213-occurrence-8952736",
@@ -2013,17 +1991,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857922/occurrences/8952330"
   },
   {
-    "uid": "schedule-request-3857923-occurrence-8952331",
-    "title": "3857923 - Basketball (Girls 7) vs STRUTHERS MIDDLE SCHOOL",
-    "summary": "3857923 - Basketball (Girls 7) vs STRUTHERS MIDDLE SCHOOL",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-09 5:00 PM",
-    "end": "2026-12-09 7:00 PM",
-    "location": "47 College St. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857923/occurrences/8952331"
-  },
-  {
     "uid": "schedule-request-3857926-occurrence-8952334",
     "title": "3857926 - Basketball (Girls V) vs Girard Sr High School",
     "summary": "3857926 - Basketball (Girls V) vs Girard Sr High School",
@@ -2099,17 +2066,6 @@
     "end": "2027-01-04 7:30 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857945/occurrences/8952353"
-  },
-  {
-    "uid": "schedule-request-3857946-occurrence-8952354",
-    "title": "3857946 - Basketball (Girls 8) vs STRUTHERS MIDDLE SCHOOL",
-    "summary": "3857946 - Basketball (Girls 8) vs STRUTHERS MIDDLE SCHOOL",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-09 6:00 PM",
-    "end": "2026-12-09 7:00 PM",
-    "location": "47 College St. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857946/occurrences/8952354"
   },
   {
     "uid": "schedule-request-3857953-occurrence-8952361",
@@ -2506,17 +2462,6 @@
     "end": "2026-12-10 5:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4122337/occurrences/9580757"
-  },
-  {
-    "uid": "schedule-request-3428269-occurrence-8094728",
-    "title": "3428269 - PLSD - Board of Education Meeting",
-    "summary": "3428269 - PLSD - Board of Education Meeting",
-    "type": "Board Meeting",
-    "color": "#00328f",
-    "start": "2026-12-09 6:00 PM",
-    "end": "2026-12-09 8:00 PM",
-    "location": "3030 Dobbins Road",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3428269/occurrences/8094728"
   },
   {
     "uid": "schedule-request-3888166-occurrence-9035137",
@@ -3199,17 +3144,6 @@
     "end": "2027-03-18 10:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4042513/occurrences/9353516"
-  },
-  {
-    "uid": "schedule-request-4056719-occurrence-9389256",
-    "title": "4056719 - Football Banquet @ The Embassy",
-    "summary": "4056719 - Football Banquet @ The Embassy",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-09 6:00 PM",
-    "end": "2026-12-09 7:00 PM",
-    "location": "The Embassy",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4056719/occurrences/9389256"
   },
   {
     "uid": "schedule-request-4058012-occurrence-9392735",
@@ -4013,17 +3947,6 @@
     "end": "2027-04-19 3:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4113414/occurrences/9554365"
-  },
-  {
-    "uid": "schedule-request-4113586-occurrence-9554770",
-    "title": "4113586 - Speech and Debate All Team Meeting @ PSHS Cafeteria\\, PSHS Library",
-    "summary": "4113586 - Speech and Debate All Team Meeting @ PSHS Cafeteria\\, PSHS Library",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-09 4:00 PM",
-    "end": "2026-12-09 6:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4113586/occurrences/9554770"
   },
   {
     "uid": "schedule-request-4114636-occurrence-9558821",
