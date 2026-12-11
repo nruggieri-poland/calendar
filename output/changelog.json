@@ -1,5 +1,47 @@
 [
   {
+    "timestamp": "2026-12-11T04:03:45.694Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858056-occurrence-8952469",
+        "title": "3858056 - Basketball (Girls V) @ South Range High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-10 7:00 PM",
+        "end": "2026-12-10 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858195-occurrence-8952718",
+        "title": "3858195 - Basketball (Girls JV) @ South Range High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-10 5:30 PM",
+        "end": "2026-12-10 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4076983-occurrence-9455664",
+        "title": "4076983 - Swimming (Coed V) @ Hubbard Community Pool",
+        "type": "Athletics - Away",
+        "start": "2026-12-12 2:30 PM",
+        "end": "2026-12-12 4:30 PM"
+      },
+      {
+        "uid": "schedule-request-4122337-occurrence-9580757",
+        "title": "4122337 - Basketball (Boys 8) vs TBD",
+        "type": "Athletics - Home",
+        "start": "2026-12-10 4:00 PM",
+        "end": "2026-12-10 5:00 PM"
+      },
+      {
+        "uid": "schedule-request-4011952-occurrence-9283899",
+        "title": "4011952 - Practice ACT @ PSHS FieldHouse",
+        "type": "Other",
+        "start": "2026-12-10 7:00 AM",
+        "end": "2026-12-10 2:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-10T10:11:28.221Z",
     "added": [],
     "removed": [
@@ -11321,26 +11363,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-15T05:41:50.263Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858053-occurrence-8952466",
-        "title": "3858053 - Soccer (Boys V) @ Girard Sr High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 7:00 PM",
-        "end": "2026-09-14 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858205-occurrence-8952728",
-        "title": "3858205 - Volleyball (Girls V) @ United High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-14 7:00 PM",
-        "end": "2026-09-14 9:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
