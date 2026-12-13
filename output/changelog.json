@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-13T03:45:35.393Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857862-occurrence-8952270",
+        "title": "3857862 - Basketball (Boys V) vs Neshannock High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-12 5:15 PM",
+        "end": "2026-12-12 7:15 PM"
+      },
+      {
+        "uid": "schedule-request-3857868-occurrence-8952276",
+        "title": "3857868 - Basketball (Girls V) vs Austintown Fitch High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-12 12:00 PM",
+        "end": "2026-12-12 2:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857955-occurrence-8952363",
+        "title": "3857955 - Poland Seminary High School vs TBD",
+        "type": "Athletics - Home",
+        "start": "2026-12-12 12:00 PM",
+        "end": "2026-12-12 1:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-12T11:40:03.436Z",
     "added": [],
     "removed": [
@@ -11264,28 +11292,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-15 4:00 PM",
         "end": "2026-09-15 6:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-15T19:26:42.513Z",
-    "added": [
-      {
-        "uid": "schedule-request-4010646-occurrence-9280284",
-        "title": "4010646 - Italian Class @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-16 12:30 PM",
-        "end": "2026-09-16 1:30 PM"
-      }
-    ],
-    "removed": [
-      {
-        "uid": "schedule-request-3907291-occurrence-9093839",
-        "title": "3907291 - NHS Application Meeting @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-15 12:30 PM",
-        "end": "2026-09-15 1:00 PM"
       }
     ],
     "edited": []
