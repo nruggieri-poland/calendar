@@ -203,8 +203,8 @@
     "summary": "3858037 - Basketball (Boys JV) @ Springfield High School",
     "type": "Athletics - Away",
     "color": "#de0720",
-    "start": "2027-01-09 10:30 AM",
-    "end": "2027-01-09 12:30 PM",
+    "start": "2027-01-09 12:00 PM",
+    "end": "2027-01-09 2:00 PM",
     "location": "Springfield High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858037/occurrences/8952450"
   },
@@ -396,17 +396,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858133/occurrences/8952656"
   },
   {
-    "uid": "schedule-request-3858135-occurrence-8952658",
-    "title": "3858135 - Basketball (Boys 8) @ Niles Middle School",
-    "summary": "3858135 - Basketball (Boys 8) @ Niles Middle School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-14 6:00 PM",
-    "end": "2026-12-14 7:00 PM",
-    "location": "Niles Middle School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858135/occurrences/8952658"
-  },
-  {
     "uid": "schedule-request-3858136-occurrence-8952659",
     "title": "3858136 - Basketball (Girls 8) @ Niles Middle School",
     "summary": "3858136 - Basketball (Girls 8) @ Niles Middle School",
@@ -555,8 +544,8 @@
     "summary": "3858184 - Basketball (Boys V) @ Springfield High School",
     "type": "Athletics - Away",
     "color": "#de0720",
-    "start": "2027-01-09 12:00 PM",
-    "end": "2027-01-09 2:00 PM",
+    "start": "2027-01-09 1:30 PM",
+    "end": "2027-01-09 3:30 PM",
     "location": "Springfield High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858184/occurrences/8952707"
   },
@@ -1199,17 +1188,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4085137/occurrences/9474605"
   },
   {
-    "uid": "schedule-request-4100878-occurrence-9516493",
-    "title": "4100878 - Basketball (Boys 7) @ Niles Middle School",
-    "summary": "4100878 - Basketball (Boys 7) @ Niles Middle School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-14 5:00 PM",
-    "end": "2026-12-14 6:00 PM",
-    "location": "Niles Middle School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4100878/occurrences/9516493"
-  },
-  {
     "uid": "schedule-request-4101157-occurrence-9517188",
     "title": "4101157 - Basketball (Girls JV) @ Liberty High School",
     "summary": "4101157 - Basketball (Girls JV) @ Liberty High School",
@@ -1254,6 +1232,28 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4118455/occurrences/9569845"
   },
   {
+    "uid": "schedule-request-4126601-occurrence-9596930",
+    "title": "4126601 - Basketball (Girls F) @ Campbell Memorial High School",
+    "summary": "4126601 - Basketball (Girls F) @ Campbell Memorial High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2026-12-29 4:00 PM",
+    "end": "2026-12-29 5:00 PM",
+    "location": "Campbell Memorial High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4126601/occurrences/9596930"
+  },
+  {
+    "uid": "schedule-request-4126686-occurrence-9597197",
+    "title": "4126686 - Track & Field (Coed MS) @ Boardman High School",
+    "summary": "4126686 - Track & Field (Coed MS) @ Boardman High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-04-26 4:30 PM",
+    "end": "2027-04-26 6:30 PM",
+    "location": "Boardman High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4126686/occurrences/9597197"
+  },
+  {
     "uid": "schedule-request-3857770-occurrence-8952178",
     "title": "3857770 - Basketball (Girls JV) vs Cardinal Mooney High School",
     "summary": "3857770 - Basketball (Girls JV) vs Cardinal Mooney High School",
@@ -1263,17 +1263,6 @@
     "end": "2027-02-08 7:30 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857770/occurrences/8952178"
-  },
-  {
-    "uid": "schedule-request-3857780-occurrence-8952188",
-    "title": "3857780 - Basketball (Girls V) vs Lakeview High School",
-    "summary": "3857780 - Basketball (Girls V) vs Lakeview High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-14 7:00 PM",
-    "end": "2026-12-14 9:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857780/occurrences/8952188"
   },
   {
     "uid": "schedule-request-3857783-occurrence-8952191",
@@ -1296,17 +1285,6 @@
     "end": "2026-12-22 9:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857790/occurrences/8952198"
-  },
-  {
-    "uid": "schedule-request-3857794-occurrence-8952202",
-    "title": "3857794 - Basketball (Girls 8) vs Niles Middle School",
-    "summary": "3857794 - Basketball (Girls 8) vs Niles Middle School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-14 6:00 PM",
-    "end": "2026-12-14 7:00 PM",
-    "location": "47 College St. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857794/occurrences/8952202"
   },
   {
     "uid": "schedule-request-3857795-occurrence-8952203",
@@ -1595,17 +1573,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857843/occurrences/8952251"
   },
   {
-    "uid": "schedule-request-3857844-occurrence-8952252",
-    "title": "3857844 - Basketball (Girls JV) vs Canfield High School",
-    "summary": "3857844 - Basketball (Girls JV) vs Canfield High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-14 5:30 PM",
-    "end": "2026-12-14 7:30 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857844/occurrences/8952252"
-  },
-  {
     "uid": "schedule-request-3857848-occurrence-8952256",
     "title": "3857848 - Basketball (Boys 7) vs LAKEVIEW MIDDLE SCHOOL",
     "summary": "3857848 - Basketball (Boys 7) vs LAKEVIEW MIDDLE SCHOOL",
@@ -1769,17 +1736,6 @@
     "end": "2027-01-27 6:00 PM",
     "location": "47 College St. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857896/occurrences/8952304"
-  },
-  {
-    "uid": "schedule-request-3857898-occurrence-8952306",
-    "title": "3857898 - Basketball (Girls 7) vs Niles Middle School",
-    "summary": "3857898 - Basketball (Girls 7) vs Niles Middle School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-14 5:00 PM",
-    "end": "2026-12-14 7:00 PM",
-    "location": "47 College St. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857898/occurrences/8952306"
   },
   {
     "uid": "schedule-request-3857900-occurrence-8952308",
@@ -2990,17 +2946,6 @@
     "end": "2027-02-20 5:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4010046/occurrences/9277716"
-  },
-  {
-    "uid": "schedule-request-4042494-occurrence-9353497",
-    "title": "4042494 - 2nd grade concert practice @ PSHS Auditorium",
-    "summary": "4042494 - 2nd grade concert practice @ PSHS Auditorium",
-    "type": "Other",
-    "color": "#828282",
-    "start": "2026-12-14 11:00 AM",
-    "end": "2026-12-14 12:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4042494/occurrences/9353497"
   },
   {
     "uid": "schedule-request-4042504-occurrence-9353507",
