@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-16T02:09:00.594Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858144-occurrence-8952667",
+        "title": "3858144 - Basketball (Boys JV) @ Lakeview High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-15 5:30 PM",
+        "end": "2026-12-15 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-3858169-occurrence-8952692",
+        "title": "3858169 - Basketball (Boys V) @ Lakeview High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-15 7:00 PM",
+        "end": "2026-12-15 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4042506-occurrence-9353509",
+        "title": "4042506 - 2nd grade concert @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-15 6:00 PM",
+        "end": "2026-12-15 7:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-15T05:59:41.723Z",
     "added": [
       {
@@ -11323,69 +11351,5 @@
       }
     ],
     "edited": []
-  },
-  {
-    "timestamp": "2026-09-16T00:58:49.376Z",
-    "added": [
-      {
-        "uid": "schedule-request-4011154-occurrence-9282451",
-        "title": "4011154 - Strategic Planning Meeting",
-        "type": "School Activity",
-        "start": "2026-09-16 6:00 PM",
-        "end": "2026-09-16 7:30 PM"
-      }
-    ],
-    "removed": [
-      {
-        "uid": "schedule-request-3858027-occurrence-8952440",
-        "title": "3858027 - Cross Country (Coed V) @ Columbiana High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 4:45 PM",
-        "end": "2026-09-15 6:45 PM"
-      },
-      {
-        "uid": "schedule-request-3858114-occurrence-8952637",
-        "title": "3858114 - Volleyball (Girls JV) @ Niles McKinley High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 5:30 PM",
-        "end": "2026-09-15 7:30 PM"
-      },
-      {
-        "uid": "schedule-request-3858197-occurrence-8952720",
-        "title": "3858197 - Cross Country (Coed MS) @ Columbiana High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 5:50 PM",
-        "end": "2026-09-15 7:50 PM"
-      },
-      {
-        "uid": "schedule-request-3946919-occurrence-9153803",
-        "title": "3946919 - Soccer (Boys JV) @ Liberty High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 6:00 PM",
-        "end": "2026-09-15 8:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858257-occurrence-8952790",
-        "title": "3858257 - Poland Players Rehearsal @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-15 6:00 PM",
-        "end": "2026-09-15 8:00 PM"
-      }
-    ],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "pshs stadium parking lot,akron university",
-            "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
   }
 ]
