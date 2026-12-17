@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-17T02:08:09.265Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858045-occurrence-8952458",
+        "title": "3858045 - Basketball (Boys 7) @ LAKEVIEW MIDDLE SCHOOL",
+        "type": "Athletics - Away",
+        "start": "2026-12-16 5:00 PM",
+        "end": "2026-12-16 6:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858065-occurrence-8952478",
+        "title": "3858065 - Basketball (Boys 8) @ LAKEVIEW MIDDLE SCHOOL",
+        "type": "Athletics - Away",
+        "start": "2026-12-16 6:00 PM",
+        "end": "2026-12-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857831-occurrence-8952239",
+        "title": "3857831 - Basketball (Girls 8) vs LAKEVIEW MIDDLE SCHOOL",
+        "type": "Athletics - Home",
+        "start": "2026-12-16 6:00 PM",
+        "end": "2026-12-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857879-occurrence-8952287",
+        "title": "3857879 - Basketball (Girls 7) vs LAKEVIEW MIDDLE SCHOOL",
+        "type": "Athletics - Home",
+        "start": "2026-12-16 5:00 PM",
+        "end": "2026-12-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857885-occurrence-8952293",
+        "title": "3857885 - Basketball (Boys F) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-16 5:00 PM",
+        "end": "2026-12-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4030323-occurrence-9315591",
+        "title": "4030323 - Swimming (Coed V) vs Ursuline High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-16 5:30 PM",
+        "end": "2026-12-16 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4101401-occurrence-9518191",
+        "title": "4101401 - Basketball (Girls F) vs South Range High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-16 6:00 PM",
+        "end": "2026-12-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3997771-occurrence-9242588",
+        "title": "3997771 - CCP Information Night @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-16 6:30 PM",
+        "end": "2026-12-16 7:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-16T02:09:00.594Z",
     "added": [],
     "removed": [
@@ -11337,19 +11400,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-16T05:47:44.915Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858207-occurrence-8952730",
-        "title": "3858207 - Volleyball (Girls V) @ Niles McKinley High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-15 7:00 PM",
-        "end": "2026-09-15 9:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
