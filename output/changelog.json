@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-17T20:53:35.971Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4102182-occurrence-9520309",
+        "title": "4102182 - Christmas Party for Mrs. Vagas' class @ PSHS Fieldhouse Lobby",
+        "type": "Other",
+        "start": "2026-12-17 11:00 AM",
+        "end": "2026-12-17 1:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-17T16:12:10.494Z",
     "added": [],
     "removed": [
@@ -11362,20 +11376,6 @@
         "type": "Other",
         "start": "2026-09-16 2:30 PM",
         "end": "2026-09-16 5:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-16T19:18:47.939Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-4010646-occurrence-9280284",
-        "title": "4010646 - Italian Class @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-16 12:30 PM",
-        "end": "2026-09-16 1:30 PM"
       }
     ],
     "edited": []
