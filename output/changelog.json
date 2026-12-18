@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-18T00:06:56.193Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858240-occurrence-8952763",
+        "title": "3858240 - 5/6 Holiday Choir Concert @ PSHS Auditorium",
+        "type": "Other",
+        "start": "2026-12-17 6:00 PM",
+        "end": "2026-12-17 7:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-17T20:53:35.971Z",
     "added": [],
     "removed": [
@@ -11351,33 +11365,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-16T22:34:38.131Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857837-occurrence-8952245",
-        "title": "3857837 - Tennis (Girls V) vs Lakeview High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-16 4:00 PM",
-        "end": "2026-09-16 6:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857846-occurrence-8952254",
-        "title": "3857846 - Volleyball (Girls 7) vs LAKEVIEW MIDDLE SCHOOL",
-        "type": "Athletics - Home",
-        "start": "2026-09-16 5:00 PM",
-        "end": "2026-09-16 6:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858260-occurrence-8952815",
-        "title": "3858260 - Poland Players Rehearsal @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-16 2:30 PM",
-        "end": "2026-09-16 5:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
