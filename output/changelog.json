@@ -1,5 +1,46 @@
 [
   {
+    "timestamp": "2026-12-18T22:35:10.773Z",
+    "added": [],
+    "removed": [],
+    "edited": [
+      {
+        "uid": "schedule-request-3858030-occurrence-8952443",
+        "title": "3858030 - Basketball (Girls 7) @ Struthers High School",
+        "type": "Athletics - Away",
+        "start": "2027-01-11 5:00 PM",
+        "end": "2027-01-11 7:00 PM",
+        "changes": {
+          "title": {
+            "from": "3858030 - Basketball (Girls 7) @ STRUTHERS MIDDLE SCHOOL",
+            "to": "3858030 - Basketball (Girls 7) @ Struthers High School"
+          },
+          "location": {
+            "from": "STRUTHERS MIDDLE SCHOOL",
+            "to": "Struthers High School"
+          }
+        }
+      },
+      {
+        "uid": "schedule-request-3858162-occurrence-8952685",
+        "title": "3858162 - Basketball (Girls 8) @ Struthers High School",
+        "type": "Athletics - Away",
+        "start": "2027-01-11 6:00 PM",
+        "end": "2027-01-11 7:00 PM",
+        "changes": {
+          "title": {
+            "from": "3858162 - Basketball (Girls 8) @ STRUTHERS MIDDLE SCHOOL",
+            "to": "3858162 - Basketball (Girls 8) @ Struthers High School"
+          },
+          "location": {
+            "from": "STRUTHERS MIDDLE SCHOOL",
+            "to": "Struthers High School"
+          }
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T13:34:12.486Z",
     "added": [],
     "removed": [
@@ -8292,68 +8333,5 @@
     ],
     "removed": [],
     "edited": []
-  },
-  {
-    "timestamp": "2026-09-18T02:47:28.108Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858194-occurrence-8952717",
-        "title": "3858194 - Football (Boys 7) @ 723 Elm Street\\, Youngstown\\, OH 44502",
-        "type": "Athletics - Away",
-        "start": "2026-09-17 6:00 PM",
-        "end": "2026-09-17 8:00 PM"
-      },
-      {
-        "uid": "schedule-request-3874125-occurrence-8997984",
-        "title": "3874125 - Football (Boys F) @ Alliance High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-17 6:00 PM",
-        "end": "2026-09-17 8:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857861-occurrence-8952269",
-        "title": "3857861 - Soccer (Boys V) vs Hubbard High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-17 7:00 PM",
-        "end": "2026-09-17 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857930-occurrence-8952338",
-        "title": "3857930 - Volleyball (Girls V) vs Lakeview High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-17 7:00 PM",
-        "end": "2026-09-17 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857949-occurrence-8952357",
-        "title": "3857949 - Volleyball (Girls JV) vs Lakeview High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-17 5:30 PM",
-        "end": "2026-09-17 7:30 PM"
-      },
-      {
-        "uid": "schedule-request-3917320-occurrence-9112880",
-        "title": "3917320 - DC Parent Meeting @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-17 7:00 PM",
-        "end": "2026-09-17 8:00 PM"
-      }
-    ],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "pshs stadium parking lot,akron university",
-            "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
   }
 ]
