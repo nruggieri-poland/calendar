@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-19T07:20:14.064Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858133-occurrence-8952656",
+        "title": "3858133 - Basketball (Boys V) @ Niles McKinley High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-18 7:00 PM",
+        "end": "2026-12-18 9:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-19T01:50:14.693Z",
     "added": [],
     "removed": [
@@ -8298,19 +8312,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-18T19:23:12.922Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-4020081-occurrence-9299522",
-        "title": "4020081 - Baseball (Boys V) vs New Castle HS",
-        "type": "Athletics - Home",
-        "start": "2027-04-01 5:00 PM",
-        "end": "2027-04-01 7:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
