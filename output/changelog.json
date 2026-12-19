@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-19T01:50:14.693Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858217-occurrence-8952740",
+        "title": "3858217 - Basketball (Boys JV) @ Niles McKinley High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-18 5:30 PM",
+        "end": "2026-12-18 7:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-18T22:35:10.773Z",
     "added": [],
     "removed": [],
@@ -8297,41 +8311,6 @@
         "end": "2027-04-01 7:00 PM"
       }
     ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-18T16:53:33.723Z",
-    "added": [
-      {
-        "uid": "schedule-request-4020082-occurrence-9299523",
-        "title": "4020082 - Baseball (Boys JV) @ New Castle HS",
-        "type": "Athletics - Away",
-        "start": "2027-04-29 5:00 PM",
-        "end": "2027-04-29 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-4020081-occurrence-9299522",
-        "title": "4020081 - Baseball (Boys V) vs New Castle HS",
-        "type": "Athletics - Home",
-        "start": "2027-04-01 5:00 PM",
-        "end": "2027-04-01 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-4020084-occurrence-9299525",
-        "title": "4020084 - Baseball (Boys V) vs Columbiana High School",
-        "type": "Athletics - Home",
-        "start": "2027-05-13 5:00 PM",
-        "end": "2027-05-13 7:00 PM"
-      },
-      {
-        "uid": "schedule-request-4020299-occurrence-9300034",
-        "title": "4020299 - Baseball (Boys V) vs New Castle HS",
-        "type": "Athletics - Home",
-        "start": "2027-04-29 5:00 PM",
-        "end": "2027-04-29 7:00 PM"
-      }
-    ],
-    "removed": [],
     "edited": []
   }
 ]
