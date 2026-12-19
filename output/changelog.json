@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-19T18:00:25.099Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4074912-occurrence-9449874",
+        "title": "4074912 - Swimming (Coed V) @ Sprire Institute",
+        "type": "Athletics - Away",
+        "start": "2026-12-19 9:00 AM",
+        "end": "2026-12-19 11:00 AM"
+      },
+      {
+        "uid": "schedule-request-4076192-occurrence-9453054",
+        "title": "4076192 - Wrestling (Boys V) @ Beaver Local High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-19 9:00 AM",
+        "end": "2026-12-19 11:00 AM"
+      },
+      {
+        "uid": "schedule-request-4081139-occurrence-9466212",
+        "title": "4081139 - Wrestling (Boys MS) @ Hubbard High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-19 10:00 AM",
+        "end": "2026-12-19 12:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-19T07:20:14.064Z",
     "added": [],
     "removed": [
@@ -8292,25 +8320,5 @@
       }
     ],
     "edited": []
-  },
-  {
-    "timestamp": "2026-09-19T00:53:31.386Z",
-    "added": [],
-    "removed": [],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "akron university,pshs stadium parking lot",
-            "to": "pshs stadium parking lot,akron university"
-          }
-        }
-      }
-    ]
   }
 ]

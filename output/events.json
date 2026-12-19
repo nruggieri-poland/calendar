@@ -836,28 +836,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4063339/occurrences/9412838"
   },
   {
-    "uid": "schedule-request-4074912-occurrence-9449874",
-    "title": "4074912 - Swimming (Coed V) @ Sprire Institute",
-    "summary": "4074912 - Swimming (Coed V) @ Sprire Institute",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-19 9:00 AM",
-    "end": "2026-12-19 11:00 AM",
-    "location": "Sprire Institute",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4074912/occurrences/9449874"
-  },
-  {
-    "uid": "schedule-request-4076192-occurrence-9453054",
-    "title": "4076192 - Wrestling (Boys V) @ Beaver Local High School",
-    "summary": "4076192 - Wrestling (Boys V) @ Beaver Local High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-19 9:00 AM",
-    "end": "2026-12-19 11:00 AM",
-    "location": "Beaver Local High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4076192/occurrences/9453054"
-  },
-  {
     "uid": "schedule-request-4076308-occurrence-9453303",
     "title": "4076308 - Wrestling (Boys V) @ Jackson-Milton High School",
     "summary": "4076308 - Wrestling (Boys V) @ Jackson-Milton High School",
@@ -988,17 +966,6 @@
     "end": "2027-01-09 11:00 AM",
     "location": "Austintown Fitch High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4081135/occurrences/9466208"
-  },
-  {
-    "uid": "schedule-request-4081139-occurrence-9466212",
-    "title": "4081139 - Wrestling (Boys MS) @ Hubbard High School",
-    "summary": "4081139 - Wrestling (Boys MS) @ Hubbard High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-19 10:00 AM",
-    "end": "2026-12-19 12:00 PM",
-    "location": "Hubbard High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4081139/occurrences/9466212"
   },
   {
     "uid": "schedule-request-4081141-occurrence-9466214",
