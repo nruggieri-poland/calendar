@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-20T20:23:40.203Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4085132-occurrence-9474600",
+        "title": "4085132 - Wrestling (Girls V) @ Hubbard High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-20 10:00 AM",
+        "end": "2026-12-20 12:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-20T00:22:14.405Z",
     "added": [],
     "removed": [
@@ -8296,27 +8310,6 @@
         "type": "Other",
         "start": "2026-09-19 9:30 AM",
         "end": "2026-09-19 5:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-19T17:41:35.695Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858134-occurrence-8952657",
-        "title": "3858134 - Cross Country (Coed MS) @ Boardman High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-19 9:00 AM",
-        "end": "2026-09-19 11:00 AM"
-      },
-      {
-        "uid": "schedule-request-3858218-occurrence-8952741",
-        "title": "3858218 - Football (Boys JV) @ Hubbard High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-19 10:00 AM",
-        "end": "2026-09-19 12:00 PM"
       }
     ],
     "edited": []
