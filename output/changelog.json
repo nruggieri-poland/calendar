@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-20T00:22:14.405Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3982463-occurrence-9215428",
+        "title": "3982463 - Speech and Debate Home Tournament @ TBD",
+        "type": "Other",
+        "start": "2026-12-19 7:00 AM",
+        "end": "2026-12-19 5:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-19T18:00:25.099Z",
     "added": [],
     "removed": [
@@ -8303,20 +8317,6 @@
         "type": "Athletics - Away",
         "start": "2026-09-19 10:00 AM",
         "end": "2026-09-19 12:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-19T05:25:11.003Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857874-occurrence-8952282",
-        "title": "3857874 - Football (Boys V) vs Hubbard High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-18 7:00 PM",
-        "end": "2026-09-18 9:00 PM"
       }
     ],
     "edited": []
