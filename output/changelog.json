@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-21T23:23:38.936Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858177-occurrence-8952700",
+        "title": "3858177 - Basketball (Boys 7) @ Girard Sr High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-21 5:00 PM",
+        "end": "2026-12-21 6:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-20T20:23:40.203Z",
     "added": [],
     "removed": [
@@ -8296,20 +8310,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-19 7:00 PM",
         "end": "2026-09-19 8:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-19T22:03:45.305Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858258-occurrence-8952800",
-        "title": "3858258 - Poland Players Set Building @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-09-19 9:30 AM",
-        "end": "2026-09-19 5:00 PM"
       }
     ],
     "edited": []
