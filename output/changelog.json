@@ -1,5 +1,61 @@
 [
   {
+    "timestamp": "2026-12-22T05:13:32.971Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858035-occurrence-8952448",
+        "title": "3858035 - Basketball (Boys 8) @ Girard Sr High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-21 6:00 PM",
+        "end": "2026-12-21 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3858039-occurrence-8952452",
+        "title": "3858039 - Basketball (Girls V) @ Crestview High School (Columbiana)",
+        "type": "Athletics - Away",
+        "start": "2026-12-21 6:15 PM",
+        "end": "2026-12-21 8:15 PM"
+      },
+      {
+        "uid": "schedule-request-3858113-occurrence-8952636",
+        "title": "3858113 - Basketball (Girls JV) @ Crestview High School (Columbiana)",
+        "type": "Athletics - Away",
+        "start": "2026-12-21 5:30 PM",
+        "end": "2026-12-21 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-3858185-occurrence-8952708",
+        "title": "3858185 - Basketball (Boys F) @ Niles McKinley High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-21 5:00 PM",
+        "end": "2026-12-21 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857813-occurrence-8952221",
+        "title": "3857813 - Basketball (Girls 7) vs Girard Sr High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-21 5:00 PM",
+        "end": "2026-12-21 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3857914-occurrence-8952322",
+        "title": "3857914 - Basketball (Girls 8) vs Girard Sr High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-21 6:00 PM",
+        "end": "2026-12-21 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-3888168-occurrence-9035147",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-21 12:00 AM",
+        "end": "2026-12-21 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-21T23:23:38.936Z",
     "added": [],
     "removed": [
@@ -8298,20 +8354,6 @@
       }
     ],
     "removed": [],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-20T00:34:21.986Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857950-occurrence-8952358",
-        "title": "3857950 - Poland Seminary High School vs TBD",
-        "type": "Athletics - Home",
-        "start": "2026-09-19 7:00 PM",
-        "end": "2026-09-19 8:00 PM"
-      }
-    ],
     "edited": []
   }
 ]
