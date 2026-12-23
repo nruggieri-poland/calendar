@@ -1166,17 +1166,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857783/occurrences/8952191"
   },
   {
-    "uid": "schedule-request-3857790-occurrence-8952198",
-    "title": "3857790 - Basketball (Boys V) vs Canfield High School",
-    "summary": "3857790 - Basketball (Boys V) vs Canfield High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-22 7:00 PM",
-    "end": "2026-12-22 9:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857790/occurrences/8952198"
-  },
-  {
     "uid": "schedule-request-3857795-occurrence-8952203",
     "title": "3857795 - Basketball (Boys F) vs South Range High School",
     "summary": "3857795 - Basketball (Boys F) vs South Range High School",
@@ -2231,17 +2220,6 @@
     "end": "2027-05-31 7:59 PM",
     "location": "Central Office, McKinley Elementary School, Poland Middle School, and Poland Seminary High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3888166/occurrences/9035143"
-  },
-  {
-    "uid": "schedule-request-3888168-occurrence-9035148",
-    "title": "3888168 - CLOSED - Winter Recess",
-    "summary": "3888168 - CLOSED - Winter Recess",
-    "type": "CLOSED",
-    "color": "#828282",
-    "start": "2026-12-22 12:00 AM",
-    "end": "2026-12-22 6:59 PM",
-    "location": "Central Office, McKinley Elementary School, Poland Middle School, and Poland Seminary High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3888168/occurrences/9035148"
   },
   {
     "uid": "schedule-request-3888168-occurrence-9035149",
