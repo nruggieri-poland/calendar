@@ -1,5 +1,26 @@
 [
   {
+    "timestamp": "2026-12-23T00:57:14.601Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3857839-occurrence-8952247",
+        "title": "3857839 - Basketball (Boys JV) vs Canfield High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-22 5:30 PM",
+        "end": "2026-12-22 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4116475-occurrence-9563552",
+        "title": "4116475 - Basketball (Girls F) vs Struthers High School",
+        "type": "Athletics - Home",
+        "start": "2026-12-22 4:00 PM",
+        "end": "2026-12-22 5:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-22T20:07:44.977Z",
     "added": [
       {
@@ -8411,27 +8432,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-20T20:10:35.438Z",
-    "added": [
-      {
-        "uid": "schedule-request-4024346-occurrence-9306086",
-        "title": "4024346 - Football (Boys F) vs Conneaut High School",
-        "type": "Athletics - Home",
-        "start": "2026-10-15 6:00 PM",
-        "end": "2026-10-15 8:00 PM"
-      }
-    ],
-    "removed": [
-      {
-        "uid": "schedule-request-3858256-occurrence-8952784",
-        "title": "3858256 - Poland Flag Football League @ Baird Mitchell",
-        "type": "Other",
-        "start": "2026-09-20 9:00 AM",
-        "end": "2026-09-20 2:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]

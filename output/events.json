@@ -1408,17 +1408,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857835/occurrences/8952243"
   },
   {
-    "uid": "schedule-request-3857839-occurrence-8952247",
-    "title": "3857839 - Basketball (Boys JV) vs Canfield High School",
-    "summary": "3857839 - Basketball (Boys JV) vs Canfield High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-22 5:30 PM",
-    "end": "2026-12-22 7:30 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3857839/occurrences/8952247"
-  },
-  {
     "uid": "schedule-request-3857841-occurrence-8952249",
     "title": "3857841 - Basketball (Girls V) vs West Branch High School",
     "summary": "3857841 - Basketball (Girls V) vs West Branch High School",
@@ -2099,17 +2088,6 @@
     "end": "2026-12-23 12:00 PM",
     "location": "3199 Dobbins Rd. Poland, Ohio 44514",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4113410/occurrences/9554354"
-  },
-  {
-    "uid": "schedule-request-4116475-occurrence-9563552",
-    "title": "4116475 - Basketball (Girls F) vs Struthers High School",
-    "summary": "4116475 - Basketball (Girls F) vs Struthers High School",
-    "type": "Athletics - Home",
-    "color": "#131cf0",
-    "start": "2026-12-22 4:00 PM",
-    "end": "2026-12-22 5:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4116475/occurrences/9563552"
   },
   {
     "uid": "schedule-request-4118454-occurrence-9569844",
