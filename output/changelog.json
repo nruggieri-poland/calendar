@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-23T20:23:04.959Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4113410-occurrence-9554354",
+        "title": "4113410 - Wrestling (Boys MS) vs TBD",
+        "type": "Athletics - Home",
+        "start": "2026-12-23 10:00 AM",
+        "end": "2026-12-23 12:00 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-23T06:54:21.331Z",
     "added": [],
     "removed": [
@@ -8412,20 +8426,6 @@
         "type": "Other",
         "start": "2026-09-21 6:00 PM",
         "end": "2026-09-21 8:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-21T21:36:02.137Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3980601-occurrence-9208629",
-        "title": "3980601 - Outdoor Club-Pickleball Tournament @ PSHS Tennis Courts",
-        "type": "Other",
-        "start": "2026-09-21 2:30 PM",
-        "end": "2026-09-21 4:00 PM"
       }
     ],
     "edited": []
