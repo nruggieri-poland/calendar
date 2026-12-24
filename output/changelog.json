@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-24T08:10:28.819Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3888168-occurrence-9035149",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-23 12:00 AM",
+        "end": "2026-12-23 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-24T01:04:21.500Z",
     "added": [],
     "removed": [
@@ -8400,27 +8414,6 @@
       }
     ],
     "removed": [],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-22T05:45:32.490Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857774-occurrence-8952182",
-        "title": "3857774 - Soccer (Girls V) vs Niles McKinley High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-21 7:00 PM",
-        "end": "2026-09-21 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857823-occurrence-8952231",
-        "title": "3857823 - Volleyball (Girls V) vs Canfield High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-21 7:00 PM",
-        "end": "2026-09-21 9:00 PM"
-      }
-    ],
     "edited": []
   }
 ]
