@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-25T09:47:39.442Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3888168-occurrence-9035150",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-24 12:00 AM",
+        "end": "2026-12-24 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-24T08:10:28.819Z",
     "added": [],
     "removed": [
@@ -8387,33 +8401,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-22T15:21:14.614Z",
-    "added": [
-      {
-        "uid": "schedule-request-4030324-occurrence-9315593",
-        "title": "4030324 - Swimming (Coed V) @ OPEN",
-        "type": "Athletics - Away",
-        "start": "2026-11-28 9:30 AM",
-        "end": "2026-11-28 11:30 AM"
-      },
-      {
-        "uid": "schedule-request-4030329-occurrence-9315597",
-        "title": "4030329 - Swimming (Coed V) @ Salem Community Center",
-        "type": "Athletics - Away",
-        "start": "2026-12-11 7:00 PM",
-        "end": "2026-12-11 9:00 PM"
-      },
-      {
-        "uid": "schedule-request-4030323-occurrence-9315591",
-        "title": "4030323 - Swimming (Coed V) vs Ursuline High School",
-        "type": "Athletics - Home",
-        "start": "2026-12-16 5:30 PM",
-        "end": "2026-12-16 7:30 PM"
-      }
-    ],
-    "removed": [],
-    "edited": []
   }
 ]
