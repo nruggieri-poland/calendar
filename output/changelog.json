@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-27T10:55:53.596Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3888168-occurrence-9035152",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-26 12:00 AM",
+        "end": "2026-12-26 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-26T08:24:47.003Z",
     "added": [],
     "removed": [
@@ -8331,20 +8345,6 @@
         "type": "Other",
         "start": "2026-09-22 6:00 PM",
         "end": "2026-09-22 8:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-22T22:38:41.448Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857883-occurrence-8952291",
-        "title": "3857883 - Tennis (Girls V) vs Boardman High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-22 4:00 PM",
-        "end": "2026-09-22 6:00 PM"
       }
     ],
     "edited": []
