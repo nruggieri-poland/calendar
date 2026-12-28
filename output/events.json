@@ -192,8 +192,8 @@
     "summary": "3858051 - Basketball (Girls V) @ Cardinal Mooney High School",
     "type": "Athletics - Away",
     "color": "#de0720",
-    "start": "2027-01-07 6:15 PM",
-    "end": "2027-01-07 8:15 PM",
+    "start": "2027-01-07 5:30 PM",
+    "end": "2027-01-07 7:30 PM",
     "location": "Cardinal Mooney High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858051/occurrences/8952464"
   },
@@ -1012,17 +1012,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/4116586/occurrences/9563836"
   },
   {
-    "uid": "schedule-request-4116587-occurrence-9563837",
-    "title": "4116587 - Basketball (Girls JV) @ Cardinal Mooney High School",
-    "summary": "4116587 - Basketball (Girls JV) @ Cardinal Mooney High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2027-01-07 5:30 PM",
-    "end": "2027-01-07 7:30 PM",
-    "location": "Cardinal Mooney High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4116587/occurrences/9563837"
-  },
-  {
     "uid": "schedule-request-4118455-occurrence-9569845",
     "title": "4118455 - Baseball (Boys JV) @ Hubbard High School",
     "summary": "4118455 - Baseball (Boys JV) @ Hubbard High School",
@@ -1032,17 +1021,6 @@
     "end": "2027-04-14 7:00 PM",
     "location": "Hubbard High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4118455/occurrences/9569845"
-  },
-  {
-    "uid": "schedule-request-4126601-occurrence-9596930",
-    "title": "4126601 - Basketball (Girls F) @ Campbell Memorial High School",
-    "summary": "4126601 - Basketball (Girls F) @ Campbell Memorial High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-29 4:00 PM",
-    "end": "2026-12-29 5:00 PM",
-    "location": "Campbell Memorial High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/4126601/occurrences/9596930"
   },
   {
     "uid": "schedule-request-4131587-occurrence-9615878",
@@ -1109,6 +1087,116 @@
     "end": "2027-05-11 6:30 PM",
     "location": "Lakeview High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4131659/occurrences/9616047"
+  },
+  {
+    "uid": "schedule-request-4132580-occurrence-9618966",
+    "title": "4132580 - Volleyball (Girls JV) @ Struthers High School",
+    "summary": "4132580 - Volleyball (Girls JV) @ Struthers High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-10-07 5:30 PM",
+    "end": "2027-10-07 7:30 PM",
+    "location": "Struthers High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132580/occurrences/9618966"
+  },
+  {
+    "uid": "schedule-request-4132581-occurrence-9618967",
+    "title": "4132581 - Volleyball (Girls JV) @ Salem High School",
+    "summary": "4132581 - Volleyball (Girls JV) @ Salem High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-09-09 5:30 PM",
+    "end": "2027-09-09 7:30 PM",
+    "location": "Salem High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132581/occurrences/9618967"
+  },
+  {
+    "uid": "schedule-request-4132582-occurrence-9618968",
+    "title": "4132582 - Volleyball (Girls JV) @ Girard Sr High School",
+    "summary": "4132582 - Volleyball (Girls JV) @ Girard Sr High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-09-28 5:30 PM",
+    "end": "2027-09-28 7:30 PM",
+    "location": "Girard Sr High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132582/occurrences/9618968"
+  },
+  {
+    "uid": "schedule-request-4132583-occurrence-9618969",
+    "title": "4132583 - Volleyball (Girls JV) @ Niles McKinley High School",
+    "summary": "4132583 - Volleyball (Girls JV) @ Niles McKinley High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-09-16 5:30 PM",
+    "end": "2027-09-16 7:30 PM",
+    "location": "Niles McKinley High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132583/occurrences/9618969"
+  },
+  {
+    "uid": "schedule-request-4132584-occurrence-9618970",
+    "title": "4132584 - Volleyball (Girls JV) @ South Range High School",
+    "summary": "4132584 - Volleyball (Girls JV) @ South Range High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-08-26 5:30 PM",
+    "end": "2027-08-26 7:30 PM",
+    "location": "South Range High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132584/occurrences/9618970"
+  },
+  {
+    "uid": "schedule-request-4132585-occurrence-9618971",
+    "title": "4132585 - Volleyball (Girls JV) @ Canfield High School",
+    "summary": "4132585 - Volleyball (Girls JV) @ Canfield High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-10-14 5:30 PM",
+    "end": "2027-10-14 7:30 PM",
+    "location": "Canfield High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132585/occurrences/9618971"
+  },
+  {
+    "uid": "schedule-request-4132586-occurrence-9618972",
+    "title": "4132586 - Volleyball (Girls JV) @ Boardman High School",
+    "summary": "4132586 - Volleyball (Girls JV) @ Boardman High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-10-11 5:30 PM",
+    "end": "2027-10-11 7:30 PM",
+    "location": "Boardman High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132586/occurrences/9618972"
+  },
+  {
+    "uid": "schedule-request-4132587-occurrence-9618973",
+    "title": "4132587 - Volleyball (Girls JV) @ Lakeview High School",
+    "summary": "4132587 - Volleyball (Girls JV) @ Lakeview High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-08-31 5:30 PM",
+    "end": "2027-08-31 7:30 PM",
+    "location": "Lakeview High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132587/occurrences/9618973"
+  },
+  {
+    "uid": "schedule-request-4132588-occurrence-9618974",
+    "title": "4132588 - Volleyball (Girls JV) @ Springfield Local High School",
+    "summary": "4132588 - Volleyball (Girls JV) @ Springfield Local High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-08-19 5:30 PM",
+    "end": "2027-08-19 7:30 PM",
+    "location": "Springfield Local High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132588/occurrences/9618974"
+  },
+  {
+    "uid": "schedule-request-4132589-occurrence-9618975",
+    "title": "4132589 - Volleyball (Girls JV) @ Hubbard High School",
+    "summary": "4132589 - Volleyball (Girls JV) @ Hubbard High School",
+    "type": "Athletics - Away",
+    "color": "#de0720",
+    "start": "2027-09-07 5:30 PM",
+    "end": "2027-09-07 7:30 PM",
+    "location": "Hubbard High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132589/occurrences/9618975"
   },
   {
     "uid": "schedule-request-3857770-occurrence-8952178",
@@ -1281,9 +1369,9 @@
     "summary": "3857822 - Basketball (Girls V) vs Springfield High School",
     "type": "Athletics - Home",
     "color": "#131cf0",
-    "start": "2026-12-28 7:00 PM",
-    "end": "2026-12-28 9:00 PM",
-    "location": "3199 Dobbins Rd. Poland, Ohio 44514",
+    "start": "2026-12-28 6:00 PM",
+    "end": "2026-12-28 8:00 PM",
+    "location": "Poland Seminary High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3857822/occurrences/8952230"
   },
   {
@@ -2077,6 +2165,149 @@
     "end": "2027-04-24 11:15 AM",
     "location": "Poland Seminary High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/4131657/occurrences/9616045"
+  },
+  {
+    "uid": "schedule-request-4132566-occurrence-9618951",
+    "title": "4132566 - Volleyball (Girls JV) vs Champion High School",
+    "summary": "4132566 - Volleyball (Girls JV) vs Champion High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-08-17 5:30 PM",
+    "end": "2027-08-17 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132566/occurrences/9618951"
+  },
+  {
+    "uid": "schedule-request-4132567-occurrence-9618952",
+    "title": "4132567 - Volleyball (Girls JV) vs Cardinal Mooney High School",
+    "summary": "4132567 - Volleyball (Girls JV) vs Cardinal Mooney High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-22 5:30 PM",
+    "end": "2027-09-22 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132567/occurrences/9618952"
+  },
+  {
+    "uid": "schedule-request-4132568-occurrence-9618953",
+    "title": "4132568 - Volleyball (Girls JV) vs Niles McKinley High School",
+    "summary": "4132568 - Volleyball (Girls JV) vs Niles McKinley High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-08-24 5:30 PM",
+    "end": "2027-08-24 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132568/occurrences/9618953"
+  },
+  {
+    "uid": "schedule-request-4132569-occurrence-9618954",
+    "title": "4132569 - Volleyball (Girls JV) vs Lakeview High School",
+    "summary": "4132569 - Volleyball (Girls JV) vs Lakeview High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-23 5:30 PM",
+    "end": "2027-09-23 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132569/occurrences/9618954"
+  },
+  {
+    "uid": "schedule-request-4132570-occurrence-9618955",
+    "title": "4132570 - Volleyball (Girls JV) vs Girard Sr High School",
+    "summary": "4132570 - Volleyball (Girls JV) vs Girard Sr High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-02 5:30 PM",
+    "end": "2027-09-02 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132570/occurrences/9618955"
+  },
+  {
+    "uid": "schedule-request-4132571-occurrence-9618956",
+    "title": "4132571 - Volleyball (Girls JV) vs Struthers High School",
+    "summary": "4132571 - Volleyball (Girls JV) vs Struthers High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-14 5:30 PM",
+    "end": "2027-09-14 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132571/occurrences/9618956"
+  },
+  {
+    "uid": "schedule-request-4132572-occurrence-9618957",
+    "title": "4132572 - Volleyball (Girls JV) vs Salem High School",
+    "summary": "4132572 - Volleyball (Girls JV) vs Salem High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-10-05 5:30 PM",
+    "end": "2027-10-05 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132572/occurrences/9618957"
+  },
+  {
+    "uid": "schedule-request-4132573-occurrence-9618958",
+    "title": "4132573 - Volleyball (Girls V) vs Champion High School",
+    "summary": "4132573 - Volleyball (Girls V) vs Champion High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-08-17 7:00 PM",
+    "end": "2027-08-17 9:00 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132573/occurrences/9618958"
+  },
+  {
+    "uid": "schedule-request-4132574-occurrence-9618959",
+    "title": "4132574 - Volleyball (Girls JV) vs Hubbard High School",
+    "summary": "4132574 - Volleyball (Girls JV) vs Hubbard High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-30 5:30 PM",
+    "end": "2027-09-30 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132574/occurrences/9618959"
+  },
+  {
+    "uid": "schedule-request-4132575-occurrence-9618960",
+    "title": "4132575 - Volleyball (Girls JV) vs South Range High School",
+    "summary": "4132575 - Volleyball (Girls JV) vs South Range High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-21 5:30 PM",
+    "end": "2027-09-21 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132575/occurrences/9618960"
+  },
+  {
+    "uid": "schedule-request-4132577-occurrence-9618963",
+    "title": "4132577 - Volleyball (Girls JV) vs Jackson-Milton High School",
+    "summary": "4132577 - Volleyball (Girls JV) vs Jackson-Milton High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-10-13 5:30 PM",
+    "end": "2027-10-13 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132577/occurrences/9618963"
+  },
+  {
+    "uid": "schedule-request-4132578-occurrence-9618964",
+    "title": "4132578 - Volleyball (Girls JV) vs United High School",
+    "summary": "4132578 - Volleyball (Girls JV) vs United High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-09-27 5:30 PM",
+    "end": "2027-09-27 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132578/occurrences/9618964"
+  },
+  {
+    "uid": "schedule-request-4132579-occurrence-9618965",
+    "title": "4132579 - Volleyball (Girls JV) vs Lowellville High School",
+    "summary": "4132579 - Volleyball (Girls JV) vs Lowellville High School",
+    "type": "Athletics - Home",
+    "color": "#131cf0",
+    "start": "2027-10-04 5:30 PM",
+    "end": "2027-10-04 7:30 PM",
+    "location": "Poland Seminary High School",
+    "link": "https://polandschools.gofmx.com/scheduling/requests/4132579/occurrences/9618965"
   },
   {
     "uid": "schedule-request-3888166-occurrence-9035137",
