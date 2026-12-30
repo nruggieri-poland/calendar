@@ -1,5 +1,278 @@
 [
   {
+    "timestamp": "2026-12-30T16:45:59.630Z",
+    "added": [
+      {
+        "uid": "schedule-request-4133156-occurrence-9620741",
+        "title": "4133156 - Soccer (Boys V) @ Hubbard High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-26 5:00 PM",
+        "end": "2027-08-26 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133157-occurrence-9620742",
+        "title": "4133157 - Soccer (Boys V) @ Salem High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-20 7:00 PM",
+        "end": "2027-09-20 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133158-occurrence-9620743",
+        "title": "4133158 - Soccer (Boys V) @ South Range High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-02 5:00 PM",
+        "end": "2027-09-02 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133159-occurrence-9620744",
+        "title": "4133159 - Soccer (Boys V) @ West Branch High School",
+        "type": "Athletics - Away",
+        "start": "2027-10-04 7:15 PM",
+        "end": "2027-10-04 9:15 PM"
+      },
+      {
+        "uid": "schedule-request-4133160-occurrence-9620745",
+        "title": "4133160 - Soccer (Boys JV) @ Austintown Fitch High School",
+        "type": "Athletics - Away",
+        "start": "2027-10-14 5:30 PM",
+        "end": "2027-10-14 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4133161-occurrence-9620746",
+        "title": "4133161 - Soccer (Boys V) @ Lakeview High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-27 7:00 PM",
+        "end": "2027-09-27 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133162-occurrence-9620747",
+        "title": "4133162 - Soccer (Boys JV) @ West Branch High School",
+        "type": "Athletics - Away",
+        "start": "2027-10-04 5:30 PM",
+        "end": "2027-10-04 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4133163-occurrence-9620748",
+        "title": "4133163 - Soccer (Boys V) @ Niles McKinley High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-13 5:00 PM",
+        "end": "2027-09-13 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133178-occurrence-9620824",
+        "title": "4133178 - Soccer (Boys V) @ Girard Sr High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-16 5:00 PM",
+        "end": "2027-09-16 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133179-occurrence-9620825",
+        "title": "4133179 - Soccer (Boys V) @ Austintown Fitch High School",
+        "type": "Athletics - Away",
+        "start": "2027-10-14 7:15 PM",
+        "end": "2027-10-14 9:15 PM"
+      },
+      {
+        "uid": "schedule-request-4133199-occurrence-9620876",
+        "title": "4133199 - Soccer (Girls V) @ Canfield High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-18 7:15 PM",
+        "end": "2027-08-18 9:15 PM"
+      },
+      {
+        "uid": "schedule-request-4133200-occurrence-9620877",
+        "title": "4133200 - Soccer (Girls V) @ Niles McKinley High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-13 7:00 PM",
+        "end": "2027-09-13 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133201-occurrence-9620878",
+        "title": "4133201 - Soccer (Girls V) @ Salem High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-20 5:00 PM",
+        "end": "2027-09-20 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133202-occurrence-9620879",
+        "title": "4133202 - Soccer (Girls V) @ Hubbard High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-26 7:00 PM",
+        "end": "2027-08-26 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133203-occurrence-9620880",
+        "title": "4133203 - Soccer (Girls JV) @ Canfield High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-18 5:30 PM",
+        "end": "2027-08-18 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4133204-occurrence-9620881",
+        "title": "4133204 - Soccer (Girls V) @ Struthers High School",
+        "type": "Athletics - Away",
+        "start": "2027-10-04 5:00 PM",
+        "end": "2027-10-04 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133205-occurrence-9620882",
+        "title": "4133205 - Soccer (Girls V) @ Boardman High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-16 7:15 PM",
+        "end": "2027-08-16 9:15 PM"
+      },
+      {
+        "uid": "schedule-request-4133206-occurrence-9620883",
+        "title": "4133206 - Soccer (Girls V) @ South Range High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-02 7:00 PM",
+        "end": "2027-09-02 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133207-occurrence-9620884",
+        "title": "4133207 - Soccer (Girls V) @ Girard Sr High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-16 7:00 PM",
+        "end": "2027-09-16 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133208-occurrence-9620885",
+        "title": "4133208 - Soccer (Girls V) @ Lakeview High School",
+        "type": "Athletics - Away",
+        "start": "2027-09-27 5:00 PM",
+        "end": "2027-09-27 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133210-occurrence-9620888",
+        "title": "4133210 - Soccer (Girls JV) @ Boardman High School",
+        "type": "Athletics - Away",
+        "start": "2027-08-16 5:30 PM",
+        "end": "2027-08-16 7:30 PM"
+      },
+      {
+        "uid": "schedule-request-4133147-occurrence-9620732",
+        "title": "4133147 - Soccer (Boys V) vs Badger High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-09 5:00 PM",
+        "end": "2027-09-09 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133148-occurrence-9620733",
+        "title": "4133148 - Soccer (Boys JV) vs Canfield High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-17 5:00 PM",
+        "end": "2027-08-17 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133149-occurrence-9620734",
+        "title": "4133149 - Soccer (Boys V) vs Canfield High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-17 7:00 PM",
+        "end": "2027-08-17 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133150-occurrence-9620735",
+        "title": "4133150 - Soccer (Boys V) vs Boardman High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-19 7:00 PM",
+        "end": "2027-08-19 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133151-occurrence-9620736",
+        "title": "4133151 - Soccer (Boys V) vs Salem High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-23 5:00 PM",
+        "end": "2027-08-23 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133152-occurrence-9620737",
+        "title": "4133152 - Soccer (Boys V) vs South Range High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-30 7:00 PM",
+        "end": "2027-09-30 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133153-occurrence-9620738",
+        "title": "4133153 - Soccer (Boys V) vs Lakeview High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-31 5:00 PM",
+        "end": "2027-08-31 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133154-occurrence-9620739",
+        "title": "4133154 - Soccer (Boys JV) vs Boardman High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-19 5:00 PM",
+        "end": "2027-08-19 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133155-occurrence-9620740",
+        "title": "4133155 - Soccer (Boys V) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-23 7:00 PM",
+        "end": "2027-09-23 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133176-occurrence-9620822",
+        "title": "4133176 - Soccer (Boys V) vs Niles McKinley High School",
+        "type": "Athletics - Home",
+        "start": "2027-10-06 7:00 PM",
+        "end": "2027-10-06 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133177-occurrence-9620823",
+        "title": "4133177 - Soccer (Boys V) vs Girard Sr High School",
+        "type": "Athletics - Home",
+        "start": "2027-10-11 7:00 PM",
+        "end": "2027-10-11 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133193-occurrence-9620870",
+        "title": "4133193 - Soccer (Girls V) vs Salem High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-23 7:00 PM",
+        "end": "2027-08-23 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133194-occurrence-9620871",
+        "title": "4133194 - Soccer (Girls V) vs Hubbard High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-23 5:00 PM",
+        "end": "2027-09-23 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133195-occurrence-9620872",
+        "title": "4133195 - Soccer (Girls V) vs South Range High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-30 5:00 PM",
+        "end": "2027-09-30 7:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133196-occurrence-9620873",
+        "title": "4133196 - Soccer (Girls V) vs Struthers High School",
+        "type": "Athletics - Home",
+        "start": "2027-09-09 7:00 PM",
+        "end": "2027-09-09 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133197-occurrence-9620874",
+        "title": "4133197 - Soccer (Girls V) vs Lakeview High School",
+        "type": "Athletics - Home",
+        "start": "2027-08-31 7:00 PM",
+        "end": "2027-08-31 9:00 PM"
+      },
+      {
+        "uid": "schedule-request-4133198-occurrence-9620875",
+        "title": "4133198 - Soccer (Girls JV) vs Howland High School",
+        "type": "Athletics - Home",
+        "start": "2027-10-14 5:00 PM",
+        "end": "2027-10-14 7:00 PM"
+      }
+    ],
+    "removed": [],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-30T08:55:14.100Z",
     "added": [],
     "removed": [
@@ -8461,34 +8734,6 @@
           "location": {
             "from": "pshs stadium parking lot,akron university",
             "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-25T18:10:36.068Z",
-    "added": [
-      {
-        "uid": "schedule-request-4045403-occurrence-9358471",
-        "title": "4045403 - Vaping Assembly @ PSHS Auditorium",
-        "type": "Other",
-        "start": "2026-10-14 7:00 AM",
-        "end": "2026-10-14 12:00 PM"
-      }
-    ],
-    "removed": [],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "akron university,pshs stadium parking lot",
-            "to": "pshs stadium parking lot,akron university"
           }
         }
       }
