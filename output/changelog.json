@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-30T22:38:05.450Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4092252-occurrence-9492796",
+        "title": "4092252 - Little Dribblers Basketball Camp @ PE Gym",
+        "type": "Other",
+        "start": "2026-12-30 3:00 PM",
+        "end": "2026-12-30 4:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-30T16:45:59.630Z",
     "added": [
       {
@@ -8718,25 +8732,5 @@
       }
     ],
     "edited": []
-  },
-  {
-    "timestamp": "2026-09-26T00:20:59.761Z",
-    "added": [],
-    "removed": [],
-    "edited": [
-      {
-        "uid": "schedule-request-3999360-occurrence-9249719",
-        "title": "3999360 - Trunk or Treat @ TBD",
-        "type": "Other",
-        "start": "2026-10-26 5:00 PM",
-        "end": "2026-10-26 7:00 PM",
-        "changes": {
-          "location": {
-            "from": "pshs stadium parking lot,akron university",
-            "to": "akron university,pshs stadium parking lot"
-          }
-        }
-      }
-    ]
   }
 ]
