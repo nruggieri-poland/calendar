@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-30T01:07:16.309Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3858148-occurrence-8952671",
+        "title": "3858148 - Basketball (Boys JV) @ Campbell Memorial High School",
+        "type": "Athletics - Away",
+        "start": "2026-12-29 5:30 PM",
+        "end": "2026-12-29 7:30 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-29T19:37:25.315Z",
     "added": [
       {
@@ -8514,26 +8528,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-24T22:56:20.290Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858108-occurrence-8952631",
-        "title": "3858108 - Tennis (Girls V) @ Girard Sr High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-24 4:00 PM",
-        "end": "2026-09-24 6:00 PM"
-      },
-      {
-        "uid": "schedule-request-3858259-occurrence-8952811",
-        "title": "3858259 - Poland Players Rehearsal @ TBD",
-        "type": "Other",
-        "start": "2026-09-24 2:30 PM",
-        "end": "2026-09-24 5:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
