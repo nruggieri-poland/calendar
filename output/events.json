@@ -110,17 +110,6 @@
     "link": "https://polandschools.gofmx.com/scheduling/requests/3858007/occurrences/8952415"
   },
   {
-    "uid": "schedule-request-3858011-occurrence-8952419",
-    "title": "3858011 - Basketball (Boys V) @ Campbell Memorial High School",
-    "summary": "3858011 - Basketball (Boys V) @ Campbell Memorial High School",
-    "type": "Athletics - Away",
-    "color": "#de0720",
-    "start": "2026-12-29 7:00 PM",
-    "end": "2026-12-29 9:00 PM",
-    "location": "Campbell Memorial High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3858011/occurrences/8952419"
-  },
-  {
     "uid": "schedule-request-3858014-occurrence-8952422",
     "title": "3858014 - Basketball (Girls 8) @ LAKEVIEW MIDDLE SCHOOL",
     "summary": "3858014 - Basketball (Girls 8) @ LAKEVIEW MIDDLE SCHOOL",
@@ -2583,17 +2572,6 @@
     "end": "2027-05-31 7:59 PM",
     "location": "Central Office, McKinley Elementary School, Poland Middle School, and Poland Seminary High School",
     "link": "https://polandschools.gofmx.com/scheduling/requests/3888166/occurrences/9035143"
-  },
-  {
-    "uid": "schedule-request-3888168-occurrence-9035155",
-    "title": "3888168 - CLOSED - Winter Recess",
-    "summary": "3888168 - CLOSED - Winter Recess",
-    "type": "CLOSED",
-    "color": "#828282",
-    "start": "2026-12-29 12:00 AM",
-    "end": "2026-12-29 6:59 PM",
-    "location": "Central Office, McKinley Elementary School, Poland Middle School, and Poland Seminary High School",
-    "link": "https://polandschools.gofmx.com/scheduling/requests/3888168/occurrences/9035155"
   },
   {
     "uid": "schedule-request-3888168-occurrence-9035156",
