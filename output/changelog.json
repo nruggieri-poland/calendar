@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-31T11:51:38.705Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3888168-occurrence-9035156",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-30 12:00 AM",
+        "end": "2026-12-30 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-30T22:38:05.450Z",
     "added": [],
     "removed": [
@@ -8715,20 +8729,6 @@
         "type": "Athletics - Home",
         "start": "2026-09-26 10:00 AM",
         "end": "2026-09-26 12:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-26T05:45:30.368Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858160-occurrence-8952683",
-        "title": "3858160 - Football (Boys V) @ South Range High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-25 7:00 PM",
-        "end": "2026-09-25 9:00 PM"
       }
     ],
     "edited": []
