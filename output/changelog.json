@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2027-01-01T09:11:32.411Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-3888168-occurrence-9035157",
+        "title": "3888168 - CLOSED - Winter Recess",
+        "type": "CLOSED",
+        "start": "2026-12-31 12:00 AM",
+        "end": "2026-12-31 6:59 PM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2026-12-31T11:51:38.705Z",
     "added": [],
     "removed": [
@@ -8697,40 +8711,5 @@
         }
       }
     ]
-  },
-  {
-    "timestamp": "2026-09-26T18:13:33.105Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3858058-occurrence-8952471",
-        "title": "3858058 - Cross Country (Coed V) @ Buhl Park",
-        "type": "Athletics - Away",
-        "start": "2026-09-26 9:15 AM",
-        "end": "2026-09-26 11:15 AM"
-      },
-      {
-        "uid": "schedule-request-3858216-occurrence-8952739",
-        "title": "3858216 - Soccer (Girls V) @ West Branch High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-26 11:30 AM",
-        "end": "2026-09-26 1:30 PM"
-      },
-      {
-        "uid": "schedule-request-3858219-occurrence-8952742",
-        "title": "3858219 - Soccer (Girls JV) @ West Branch High School",
-        "type": "Athletics - Away",
-        "start": "2026-09-26 10:00 AM",
-        "end": "2026-09-26 12:00 PM"
-      },
-      {
-        "uid": "schedule-request-3857892-occurrence-8952300",
-        "title": "3857892 - Football (Boys JV) vs South Range High School",
-        "type": "Athletics - Home",
-        "start": "2026-09-26 10:00 AM",
-        "end": "2026-09-26 12:00 PM"
-      }
-    ],
-    "edited": []
   }
 ]
