@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2027-01-02T17:49:11.072Z",
+    "added": [],
+    "removed": [
+      {
+        "uid": "schedule-request-4031679-occurrence-9317172",
+        "title": "4031679 - Swimming (Coed V) @ YSU",
+        "type": "Athletics - Away",
+        "start": "2027-01-02 8:30 AM",
+        "end": "2027-01-02 10:30 AM"
+      }
+    ],
+    "edited": []
+  },
+  {
     "timestamp": "2027-01-02T11:54:32.318Z",
     "added": [],
     "removed": [
@@ -8680,20 +8694,6 @@
         "type": "Other",
         "start": "2026-09-27 9:00 AM",
         "end": "2026-09-27 2:00 PM"
-      }
-    ],
-    "edited": []
-  },
-  {
-    "timestamp": "2026-09-27T00:07:01.753Z",
-    "added": [],
-    "removed": [
-      {
-        "uid": "schedule-request-3857924-occurrence-8952332",
-        "title": "3857924 - Poland Seminary High School vs TBD",
-        "type": "Athletics - Home",
-        "start": "2026-09-26 7:00 PM",
-        "end": "2026-09-26 8:00 PM"
       }
     ],
     "edited": []
